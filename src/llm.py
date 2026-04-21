@@ -40,17 +40,10 @@ def ensure_model(model: str, host: str = "http://localhost:11434") -> None:
     client = ollama.Client(host=host)
     local_models = [m.model for m in client.list().models]
 
-    # Check exact match or tag-less match (e.g. "qwen2.5vl:32b" matches "qwen2.5vl:32b")
+    # Check exact match
     if model in local_models:
         logger.info(f"Model {model} is already available")
         return
-
-    # Also check without the tag
-    model_base = model.split(":")[0]
-    for lm in local_models:
-        if lm.startswith(model_base):
-            logger.info(f"Model {model} matched local model {lm}")
-            return
 
     logger.info(f"Pulling model {model} — this may take a while …")
     client.pull(model)

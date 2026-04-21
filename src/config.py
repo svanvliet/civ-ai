@@ -13,8 +13,8 @@ class ExpertiseLevel(Enum):
 
 @dataclass
 class ModelConfig:
-    primary: str = "qwen2.5vl:32b"
-    fallback_1: str = "llama3.2-vision:11b"
+    primary: str = "qwen2.5vl:7b"
+    fallback_1: str = "qwen2.5vl:32b"
     fallback_2: str = "qwen2.5vl:7b"
     temperature: float = 0.7
     context_length: int = 32768
