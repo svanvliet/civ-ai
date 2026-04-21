@@ -232,6 +232,55 @@ footer { opacity: 0.4; }
 
 /* ---- Prevent Cinzel small-caps from leaking into body text ---- */
 * { font-variant: normal !important; }
+
+/* ---- LAYOUT: full-viewport flex with pinned input ---- */
+.gradio-container > .main,
+.gradio-container > div:first-child {
+    height: 100vh !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+}
+
+/* The Row containing chat + sidebar should take all available space */
+.main-row {
+    flex: 1 1 0 !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+}
+
+/* Chat column — flex column so chatbot grows and input stays at bottom */
+.chat-column {
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+    overflow: hidden !important;
+}
+
+.chat-column > div:first-child {
+    flex: 1 1 0 !important;
+    min-height: 0 !important;
+    overflow: hidden !important;
+}
+
+/* Make sure the chatbot itself scrolls internally */
+.chat-column .chatbot {
+    height: 100% !important;
+    max-height: 100% !important;
+    overflow-y: auto !important;
+}
+
+/* Input box stays pinned at the bottom — never scrolls away */
+.chat-input {
+    flex-shrink: 0 !important;
+    padding: 8px 0 4px 0 !important;
+}
+
+/* Sidebar scrolls if needed */
+.sidebar-column {
+    overflow-y: auto !important;
+    height: 100% !important;
+}
 """
 
 # ---------------------------------------------------------------------------
@@ -316,19 +365,19 @@ def create_ui(
         gr.HTML('<div class="app-title">⚔️ The Grand Strategist ⚔️</div>')
         gr.HTML('<div class="subtitle">Your Civilization VI AI Advisor</div>')
 
-        with gr.Row(equal_height=True):
-            with gr.Column(scale=4):
+        with gr.Row(elem_classes="main-row"):
+            with gr.Column(scale=4, elem_classes="chat-column"):
                 chatbot = gr.Chatbot(
                     show_label=False,
-                    height="calc(100vh - 180px)",
                 )
                 msg = gr.Textbox(
                     placeholder="Ask your advisor… What should I build? Where should I settle?",
                     show_label=False,
                     container=False,
+                    elem_classes="chat-input",
                 )
 
-            with gr.Column(scale=1):
+            with gr.Column(scale=1, elem_classes="sidebar-column"):
                 gr.HTML('<div class="sidebar-title">⚙ Advisor Settings</div>')
 
                 expertise = gr.Radio(
