@@ -21,120 +21,164 @@ logger = logging.getLogger(__name__)
 # ---------------------------------------------------------------------------
 
 CIV6_CSS = """
-@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Cinzel+Decorative:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap');
 
 :root {
     --civ6-gold: #dfc373;
     --civ6-dark-gold: #a98c36;
     --civ6-parchment: #f3ecd7;
-    --civ6-brown: #453c29;
-    --civ6-dark-brown: #2a2418;
-    --civ6-navy: #0a2239;
-    --civ6-text: #f3ecd7;
-    --civ6-text-dark: #22211e;
-    --civ6-border: #a98c36;
+    --civ6-brown: #3a3225;
+    --civ6-dark-brown: #1e1a14;
+    --civ6-panel: #2e2820;
+    --civ6-navy: #0f2d4a;
+    --civ6-text: #e8dcc8;
+    --civ6-text-muted: #9e927e;
 }
 
-/* Global */
+/* ---- Global ---- */
 body, .gradio-container {
     background: var(--civ6-dark-brown) !important;
-    font-family: 'Cinzel', 'Garamond', 'Georgia', serif !important;
     color: var(--civ6-text) !important;
 }
 
 .gradio-container {
     max-width: 100% !important;
+    height: 100vh !important;
+    font-family: 'EB Garamond', 'Georgia', serif !important;
+    font-size: 16px !important;
 }
 
-/* Header / title */
+/* ---- Header ---- */
 .app-title {
     text-align: center;
-    color: var(--civ6-gold) !important;
-    font-family: 'Cinzel Decorative', 'Cinzel', serif !important;
+    color: var(--civ6-gold);
+    font-family: 'Cinzel', serif;
     font-weight: 700;
-    font-size: 1.6em;
+    font-size: 1.4em;
     text-transform: uppercase;
-    letter-spacing: 0.15em;
-    padding: 12px 0 4px 0;
+    letter-spacing: 0.12em;
+    padding: 10px 0 6px 0;
     border-bottom: 2px solid var(--civ6-dark-gold);
-    margin-bottom: 8px;
     text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+    margin: 0 20px 4px 20px;
 }
 
 .subtitle {
     text-align: center;
-    color: var(--civ6-parchment);
-    font-size: 0.85em;
-    opacity: 0.7;
-    margin-bottom: 12px;
-    letter-spacing: 0.05em;
+    color: var(--civ6-text-muted);
+    font-family: 'EB Garamond', serif;
+    font-style: italic;
+    font-size: 0.95em;
+    margin-bottom: 8px;
 }
 
-/* Chat container */
-.chatbot {
+/* ---- Chatbot container ---- */
+.chatbot, .chatbot > div {
     background: var(--civ6-brown) !important;
-    border: 2px solid var(--civ6-dark-gold) !important;
-    border-radius: 8px !important;
-    box-shadow: 0 4px 16px rgba(0,0,0,0.4) !important;
-}
-
-/* Chat messages */
-.chatbot .message {
-    font-family: 'Cinzel', 'Georgia', serif !important;
-    font-size: 0.95em !important;
-    line-height: 1.6 !important;
-}
-
-.chatbot .user-message, .chatbot .message.user {
-    background: var(--civ6-navy) !important;
-    color: var(--civ6-parchment) !important;
     border: 1px solid var(--civ6-dark-gold) !important;
     border-radius: 8px !important;
 }
 
-.chatbot .bot-message, .chatbot .message.bot {
-    background: var(--civ6-dark-brown) !important;
-    color: var(--civ6-parchment) !important;
-    border: 1px solid rgba(169, 140, 54, 0.4) !important;
+/* ---- Message bubbles — target Gradio 6 actual structure ---- */
+/* Bot messages */
+.chatbot .bot {
+    background: var(--civ6-panel) !important;
+    color: var(--civ6-text) !important;
+    border: 1px solid rgba(169, 140, 54, 0.25) !important;
     border-radius: 8px !important;
 }
 
-/* Input area */
-.textbox textarea, .textbox input {
+.chatbot .bot p, .chatbot .bot li, .chatbot .bot span,
+.chatbot .bot div {
+    color: var(--civ6-text) !important;
+    font-family: 'EB Garamond', 'Georgia', serif !important;
+    font-size: 1.05em !important;
+    line-height: 1.65 !important;
+    text-transform: none !important;
+}
+
+/* User messages */
+.chatbot .user {
+    background: var(--civ6-navy) !important;
+    color: var(--civ6-parchment) !important;
+    border: 1px solid rgba(169, 140, 54, 0.3) !important;
+    border-radius: 8px !important;
+}
+
+.chatbot .user p, .chatbot .user li, .chatbot .user span,
+.chatbot .user div {
+    color: var(--civ6-parchment) !important;
+    font-family: 'EB Garamond', 'Georgia', serif !important;
+    text-transform: none !important;
+}
+
+/* Catch-all for any message wrapper Gradio uses */
+.chatbot [data-testid="bot"], .chatbot [data-testid="user"],
+.chatbot .message, .chatbot .bubble-wrap,
+.chatbot .role-bot, .chatbot .role-user {
+    font-family: 'EB Garamond', 'Georgia', serif !important;
+    text-transform: none !important;
+}
+
+/* Force dark background on any white panels inside chatbot */
+.chatbot div[class*="message"], .chatbot div[class*="bubble"],
+.chatbot .prose, .chatbot .markdown {
+    background: transparent !important;
+    color: var(--civ6-text) !important;
+    text-transform: none !important;
+}
+
+/* Headings and bold inside messages — gold accent */
+.chatbot strong, .chatbot b {
+    color: var(--civ6-gold) !important;
+}
+
+.chatbot h1, .chatbot h2, .chatbot h3, .chatbot h4 {
+    color: var(--civ6-gold) !important;
+    font-family: 'Cinzel', serif !important;
+    text-transform: none !important;
+}
+
+.chatbot ol, .chatbot ul {
+    margin-left: 1.2em;
+}
+
+/* ---- Input textbox ---- */
+textarea, input[type="text"] {
     background: var(--civ6-brown) !important;
     color: var(--civ6-parchment) !important;
     border: 2px solid var(--civ6-dark-gold) !important;
     border-radius: 6px !important;
-    font-family: 'Cinzel', 'Georgia', serif !important;
-    font-size: 0.95em !important;
+    font-family: 'EB Garamond', 'Georgia', serif !important;
+    font-size: 1.05em !important;
+    text-transform: none !important;
 }
 
-.textbox textarea:focus, .textbox input:focus {
+textarea:focus, input[type="text"]:focus {
     border-color: var(--civ6-gold) !important;
-    box-shadow: 0 0 8px rgba(223, 195, 115, 0.3) !important;
+    box-shadow: 0 0 8px rgba(223, 195, 115, 0.25) !important;
 }
 
-.textbox textarea::placeholder, .textbox input::placeholder {
-    color: rgba(243, 236, 215, 0.4) !important;
+textarea::placeholder, input::placeholder {
+    color: var(--civ6-text-muted) !important;
+    font-style: italic !important;
+    text-transform: none !important;
 }
 
-/* Buttons */
-button.primary, button.submit-btn {
+/* ---- Buttons ---- */
+button.primary {
     background: linear-gradient(135deg, var(--civ6-dark-gold), var(--civ6-gold)) !important;
     color: var(--civ6-dark-brown) !important;
     border: none !important;
     border-radius: 6px !important;
     font-family: 'Cinzel', serif !important;
-    font-weight: 700 !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.08em !important;
+    font-weight: 600 !important;
+    letter-spacing: 0.05em !important;
     box-shadow: 0 2px 6px rgba(0,0,0,0.3) !important;
-    transition: all 0.2s ease !important;
 }
 
-button.primary:hover, button.submit-btn:hover {
+button.primary:hover {
     background: linear-gradient(135deg, var(--civ6-gold), #edd99a) !important;
-    box-shadow: 0 3px 10px rgba(223, 195, 115, 0.4) !important;
 }
 
 button.secondary {
@@ -143,79 +187,51 @@ button.secondary {
     border: 1px solid var(--civ6-dark-gold) !important;
     border-radius: 6px !important;
     font-family: 'Cinzel', serif !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.05em !important;
 }
 
 button.secondary:hover {
     background: var(--civ6-dark-brown) !important;
-    border-color: var(--civ6-gold) !important;
 }
 
-/* Sidebar / settings panel */
-.sidebar-panel {
-    background: var(--civ6-brown) !important;
-    border: 1px solid var(--civ6-dark-gold) !important;
-    border-radius: 8px !important;
-    padding: 12px !important;
+/* ---- Sidebar ---- */
+.sidebar-title {
+    color: var(--civ6-gold);
+    font-family: 'Cinzel', serif;
+    font-weight: 600;
+    font-size: 0.95em;
+    letter-spacing: 0.08em;
+    border-bottom: 1px solid var(--civ6-dark-gold);
+    padding-bottom: 6px;
+    margin-bottom: 10px;
 }
 
-/* Radio buttons / dropdowns */
-.gradio-radio label, .gradio-dropdown {
-    color: var(--civ6-parchment) !important;
-    font-family: 'Cinzel', serif !important;
-}
-
-/* Labels */
-label, .label-text {
+/* Radio / labels — NOT uppercase */
+label, .label-text, span.text-lg {
     color: var(--civ6-gold) !important;
     font-family: 'Cinzel', serif !important;
-    text-transform: uppercase !important;
-    letter-spacing: 0.08em !important;
     font-size: 0.85em !important;
+    text-transform: none !important;
 }
 
-/* Scrollbar styling */
-::-webkit-scrollbar {
-    width: 8px;
-}
-::-webkit-scrollbar-track {
-    background: var(--civ6-dark-brown);
-}
-::-webkit-scrollbar-thumb {
-    background: var(--civ6-dark-gold);
-    border-radius: 4px;
-}
-::-webkit-scrollbar-thumb:hover {
-    background: var(--civ6-gold);
+/* Radio option labels */
+.gradio-radio label span, .gradio-radio .label-text {
+    text-transform: none !important;
+    font-family: 'EB Garamond', serif !important;
+    color: var(--civ6-text) !important;
+    font-size: 1em !important;
 }
 
-/* Screenshot thumbnail */
-.screenshot-thumb img {
-    border: 1px solid var(--civ6-dark-gold);
-    border-radius: 4px;
-    max-height: 200px;
-}
+/* ---- Scrollbar ---- */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--civ6-dark-brown); }
+::-webkit-scrollbar-thumb { background: var(--civ6-dark-gold); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--civ6-gold); }
 
-/* Accordion */
-.accordion {
-    border: 1px solid var(--civ6-dark-gold) !important;
-    background: var(--civ6-brown) !important;
-    border-radius: 6px !important;
-}
+/* ---- Footer — tone it down ---- */
+footer { opacity: 0.4; }
 
-/* Markdown in bot messages */
-.chatbot .message h1, .chatbot .message h2, .chatbot .message h3 {
-    color: var(--civ6-gold) !important;
-}
-
-.chatbot .message strong {
-    color: var(--civ6-gold) !important;
-}
-
-.chatbot .message ul, .chatbot .message ol {
-    margin-left: 1.2em;
-}
+/* ---- Prevent Cinzel small-caps from leaking into body text ---- */
+* { font-variant: normal !important; }
 """
 
 # ---------------------------------------------------------------------------
@@ -296,28 +312,24 @@ def create_ui(
             yield chat_history
 
     # --- Build the Gradio app ---
-    with gr.Blocks(title="Civ AI — Grand Strategist") as app:
+    with gr.Blocks(title="Civ AI — Grand Strategist", fill_height=True) as app:
         gr.HTML('<div class="app-title">⚔️ The Grand Strategist ⚔️</div>')
         gr.HTML('<div class="subtitle">Your Civilization VI AI Advisor</div>')
 
-        with gr.Row():
+        with gr.Row(equal_height=True):
             with gr.Column(scale=4):
                 chatbot = gr.Chatbot(
-                    height=600,
                     show_label=False,
+                    height="calc(100vh - 180px)",
                 )
                 msg = gr.Textbox(
-                    placeholder="What should I build next? Where should I settle? What's happening on my borders?",
+                    placeholder="Ask your advisor… What should I build? Where should I settle?",
                     show_label=False,
                     container=False,
-                    scale=4,
                 )
 
             with gr.Column(scale=1):
-                gr.HTML('<div style="color: var(--civ6-gold); font-family: Cinzel, serif; '
-                        'text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.9em; '
-                        'border-bottom: 1px solid #a98c36; padding-bottom: 6px; margin-bottom: 10px;">'
-                        '⚙ Advisor Settings</div>')
+                gr.HTML('<div class="sidebar-title">⚙ Advisor Settings</div>')
 
                 expertise = gr.Radio(
                     choices=["Beginner", "Intermediate", "Advanced"],
