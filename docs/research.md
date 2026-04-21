@@ -123,6 +123,35 @@ The only way to interface with external tools would be DLL/SDK hooks outside the
 - Exact Civ VI window title string on macOS (need to verify at runtime)
 - Whether Ollama supports streaming responses with vision models (for progressive display)
 - Optimal image resolution to send to the model (full window vs. downscaled)
+- Optimal RAG chunk size and top-K for retrieval quality vs. token budget
+- Whether sentence-transformers embedding model needs to run on GPU or if CPU is fast enough at startup
+
+## Knowledge Architecture Decision
+
+### Problem
+The full Civ VI knowledge base (50+ leaders, 67+ techs, 50+ civics, all wonders, units, districts, etc.) exceeds 50K tokens — too much to include in every prompt. But the model needs domain knowledge to give good advice.
+
+### Options Considered
+
+| Approach | Pros | Cons |
+|----------|------|------|
+| Everything in system prompt | Simple, no extra infra | Blows context budget, degrades quality with irrelevant info |
+| Pure RAG | Context-efficient, relevant | Adds complexity, may miss important context if retrieval fails |
+| **Tiered hybrid (chosen)** | Always-on fundamentals + targeted retrieval | Best balance of always-available knowledge and context efficiency |
+| Fine-tuned model | Knowledge baked into weights | Requires training data, compute, and maintenance; not practical for local setup |
+
+### Chosen: 3-Layer Tiered Prompt System
+
+- **Layer 1** (always loaded, ~3-5K): Persona, visual interpretation guide, response format
+- **Layer 2** (always loaded, ~5-10K): Game fundamentals, victory conditions, key mechanics
+- **Layer 3** (RAG per query, ~5-15K): Specific knowledge retrieved based on user question
+
+### RAG Stack
+- **Vector store**: ChromaDB (local, serverless, Python-native)
+- **Embedding model**: `all-MiniLM-L6-v2` via sentence-transformers (~80MB, fast on CPU)
+- **Knowledge format**: Structured YAML files (human-readable, version-controlled, easy to update)
+- **Indexing**: At application startup, load YAMLs → chunk by logical entry → embed → index
+- **Retrieval**: Per query, embed question → retrieve top-K chunks → inject as Layer 3
 
 ## References
 
