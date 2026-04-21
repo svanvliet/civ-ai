@@ -1,0 +1,583 @@
+# Civilization VI Technology Tree
+# Organized by era with prerequisites, eurekas, and unlocks
+
+tech_tree:
+  ancient:
+    - name: "Pottery"
+      era: "Ancient"
+      prerequisites: []
+      eureka: "Found and settle your second city"
+      unlocks:
+        - "Granary (building)"
+        - "Builder can create Farms on resources"
+
+    - name: "Animal Husbandry"
+      era: "Ancient"
+      prerequisites: []
+      eureka: "Find a second Luxury resource"
+      unlocks:
+        - "Improve Cattle, Sheep, Horses"
+        - "Reveals Horses on map"
+        - "Pasture improvement"
+
+    - name: "Mining"
+      era: "Ancient"
+      prerequisites: []
+      eureka: "Improve a strategic resource"
+      unlocks:
+        - "Improve Stone, Copper"
+        - "Mine improvement"
+        - "Allow Mines on Hills"
+
+    - name: "Sailing"
+      era: "Ancient"
+      prerequisites: []
+      eureka: "Meet another civilization"
+      unlocks:
+        - "Galley (unit)"
+        - "Can embark civilian units"
+        - "Fishing Boats improvement"
+        - "Lighthouse (building)"
+
+    - name: "Astrology"
+      era: "Ancient"
+      prerequisites: []
+      eureka: "Find a natural wonder"
+      unlocks:
+        - "Holy Site (district)"
+        - "Shrine (building)"
+
+    - name: "Archery"
+      era: "Ancient"
+      prerequisites: []
+      eureka: "Kill a unit with a slinger"
+      unlocks:
+        - "Archer (unit)"
+
+    - name: "The Wheel"
+      era: "Ancient"
+      prerequisites: []
+      eureka: "Find the Eureka for 3 other technologies"
+      unlocks:
+        - "Heavy Chariot (unit)"
+        - "Water Mill (building)"
+        - "Road movement bonus"
+
+    - name: "Writing"
+      era: "Ancient"
+      prerequisites: ["Pottery"]
+      eureka: "Meet two city-states"
+      unlocks:
+        - "Campus (district)"
+        - "Library (building)"
+        - "Allows Tribal Council government"
+
+    - name: "Masonry"
+      era: "Ancient"
+      prerequisites: ["Mining"]
+      eureka: "Build a specialty district"
+      unlocks:
+        - "Walls (building)"
+        - "Pyramids (wonder)"
+        - "Stonehenge (wonder)"
+
+    - name: "Bronze Working"
+      era: "Ancient"
+      prerequisites: ["Mining"]
+      eureka: "Kill 3 Barbarians"
+      unlocks:
+        - "Spearman (unit)"
+        - "Battering Ram (unit)"
+        - "Reveals Iron on map"
+        - "Remove Marsh/Forest with builders"
+
+    - name: "Code of Laws"
+      era: "Ancient"
+      prerequisites: ["Writing"]
+      eureka: "Meet three city-states"
+      unlocks:
+        - "Political Philosophy (civic prerequisite)"
+
+    - name: "Shipbuilding"
+      era: "Ancient"
+      prerequisites: ["Sailing", "Bronze Working"]
+      eureka: "Own 2 Galleys"
+      unlocks:
+        - "Quadrireme (unit)"
+        - "Can cross ocean tiles"
+
+    - name: "Irrigation"
+      era: "Ancient"
+      prerequisites: ["Pottery", "Animal Husbandry"]
+      eureka: "Farm a resource"
+      unlocks:
+        - "Allows farms without fresh water requirement"
+
+    - name: "Horseback Riding"
+      era: "Ancient"
+      prerequisites: ["Animal Husbandry"]
+      eureka: "Build a pasture"
+      unlocks:
+        - "Horseman (unit)"
+
+    - name: "Iron Working"
+      era: "Ancient"
+      prerequisites: ["Bronze Working"]
+      eureka: "Build an Encampment district"
+      unlocks:
+        - "Swordsman (unit)"
+        - "Legion (Roman unique unit)"
+        - "Allow Iron mines"
+
+  classical:
+    - name: "Currency"
+      era: "Classical"
+      prerequisites: ["Writing"]
+      eureka: "Build a Commercial Hub district"
+      unlocks:
+        - "Commercial Hub (district)"
+        - "Market (building)"
+
+    - name: "Construction"
+      era: "Classical"
+      prerequisites: ["Masonry", "Horseback Riding"]
+      eureka: "Build water mill or build aqueduct"
+      unlocks:
+        - "Aqueduct (district)"
+        - "Colosseum (wonder)"
+
+    - name: "Engineering"
+      era: "Classical"
+      prerequisites: ["The Wheel", "Iron Working"]
+      eureka: "Build ancient era wonder"
+      unlocks:
+        - "Catapult (unit)"
+        - "Roads connect cities automatically"
+
+    - name: "Mathematics"
+      era: "Classical"
+      prerequisites: ["Currency"]
+      eureka: "Build 3 different specialty districts"
+      unlocks:
+        - "Petra (wonder)"
+        - "Hanging Gardens (wonder)"
+
+    - name: "Celestial Navigation"
+      era: "Classical"
+      prerequisites: ["Sailing", "Astrology"]
+      eureka: "Improve 2 sea resources"
+      unlocks:
+        - "Harbor (district)"
+        - "Lighthouse (building)"
+        - "Great Lighthouse (wonder)"
+
+    - name: "Optics"
+      era: "Classical"
+      prerequisites: ["Celestial Navigation"]
+      eureka: "Build a lighthouse in a Harbor"
+      unlocks:
+        - "Can embark onto Ocean tiles"
+
+    - name: "Games and Recreation"
+      era: "Classical"
+      prerequisites: ["Construction"]
+      eureka: "Research 4 Civic boosts"
+      unlocks:
+        - "Entertainment Complex (district)"
+        - "Arena (building)"
+
+  medieval:
+    - name: "Machinery"
+      era: "Medieval"
+      prerequisites: ["Engineering", "Currency"]
+      eureka: "Have 3 archers"
+      unlocks:
+        - "Crossbowman (unit)"
+
+    - name: "Military Engineering"
+      era: "Medieval"
+      prerequisites: ["Construction", "Engineering"]
+      eureka: "Build an aqueduct adjacent to an encampment"
+      unlocks:
+        - "Military Engineer (unit)"
+        - "Siege Tower (unit)"
+
+    - name: "Stirrups"
+      era: "Medieval"
+      prerequisites: ["Horseback Riding"]
+      eureka: "Have 3 horsemen"
+      unlocks:
+        - "Knight (unit)"
+
+    - name: "Apprenticeship"
+      era: "Medieval"
+      prerequisites: ["Currency", "Horseback Riding"]
+      eureka: "Build 3 mines"
+      unlocks:
+        - "Man-at-Arms (unit)"
+
+    - name: "Castles"
+      era: "Medieval"
+      prerequisites: ["Construction", "Mathematics"]
+      eureka: "Build a government plaza"
+      unlocks:
+        - "Medieval Walls (building)"
+        - "Alhambra (wonder)"
+
+    - name: "Education"
+      era: "Medieval"
+      prerequisites: ["Mathematics", "Apprenticeship"]
+      eureka: "Build a Campus with a Library"
+      unlocks:
+        - "University (building)"
+        - "Oxford University (wonder)"
+
+    - name: "Naval Gunnery"
+      era: "Medieval"
+      prerequisites: ["Machinery", "Shipbuilding"]
+      eureka: "Kill a unit with a quadrireme"
+      unlocks:
+        - "Frigate (unit)"
+
+    - name: "Buttress"
+      era: "Medieval"
+      prerequisites: ["Games and Recreation", "Currency"]
+      eureka: "Build 2 temples"
+      unlocks:
+        - "Mont St. Michel (wonder)"
+
+  renaissance:
+    - name: "Astronomy"
+      era: "Renaissance"
+      prerequisites: ["Education", "Optics"]
+      eureka: "Adjacent to mountain with campus that has university"
+      unlocks:
+        - "Caravel (unit)"
+        - "Navigation promotions for naval units"
+
+    - name: "Banking"
+      era: "Renaissance"
+      prerequisites: ["Stirrups", "Education"]
+      eureka: "Build commercial hub with a market"
+      unlocks:
+        - "Bank (building)"
+        - "Reyna the Financier (governor)"
+
+    - name: "Cartography"
+      era: "Renaissance"
+      prerequisites: ["Shipbuilding", "Education"]
+      eureka: "Find two natural wonders"
+      unlocks:
+        - "Can cross Ocean tiles"
+        - "Trading posts"
+
+    - name: "Gunpowder"
+      era: "Renaissance"
+      prerequisites: ["Apprenticeship", "Stirrups"]
+      eureka: "Build an armory"
+      unlocks:
+        - "Musketman (unit)"
+
+    - name: "Mass Production"
+      era: "Renaissance"
+      prerequisites: ["Shipbuilding", "Machinery"]
+      eureka: "Build a shipyard"
+      unlocks:
+        - "Shipyard (building)"
+
+    - name: "Printing"
+      era: "Renaissance"
+      prerequisites: ["Machinery", "Education"]
+      eureka: "Build 2 universities"
+      unlocks:
+        - "Great Works capacity bonus"
+
+    - name: "Square Rigging"
+      era: "Renaissance"
+      prerequisites: ["Cartography", "Gunpowder"]
+      eureka: "Build 2 caravels"
+      unlocks:
+        - "Privateer (unit)"
+
+    - name: "Metallurgy"
+      era: "Renaissance"
+      prerequisites: ["Gunpowder", "Apprenticeship"]
+      eureka: "Build 2 cannons"
+      unlocks:
+        - "Cannon (unit)"
+
+    - name: "Siege Tactics"
+      era: "Renaissance"
+      prerequisites: ["Castles", "Metallurgy"]
+      eureka: "Research 2 Renaissance era technologies"
+      unlocks:
+        - "Renaissance Walls (building)"
+
+  industrial:
+    - name: "Scientific Theory"
+      era: "Industrial"
+      prerequisites: ["Banking", "Astronomy"]
+      eureka: "Build 3 universities"
+      unlocks:
+        - "Museum (building)"
+        - "Archaeologist (unit)"
+
+    - name: "Industrialization"
+      era: "Industrial"
+      prerequisites: ["Mass Production", "Square Rigging"]
+      eureka: "Build shipyard and have 7 improved resources"
+      unlocks:
+        - "Industrial Zone (district)"
+        - "Factory (building)"
+
+    - name: "Ballistics"
+      era: "Industrial"
+      prerequisites: ["Metallurgy", "Scientific Theory"]
+      eureka: "Build 2 forts with military engineers"
+      unlocks:
+        - "Field Cannon (unit)"
+
+    - name: "Military Science"
+      era: "Industrial"
+      prerequisites: ["Printing", "Siege Tactics"]
+      eureka: "Build military academy"
+      unlocks:
+        - "Line Infantry (unit)"
+
+    - name: "Steam Power"
+      era: "Industrial"
+      prerequisites: ["Industrialization"]
+      eureka: "Build workshop and have improved coal"
+      unlocks:
+        - "Ironclad (unit)"
+
+    - name: "Sanitation"
+      era: "Industrial"
+      prerequisites: ["Scientific Theory"]
+      eureka: "Build 2 aqueducts"
+      unlocks:
+        - "Sewer (building)"
+        - "Neighborhoods get extra housing"
+
+    - name: "Economics"
+      era: "Industrial"
+      prerequisites: ["Scientific Theory", "Ballistics"]
+      eureka: "Build 4 banks"
+      unlocks:
+        - "Stock Exchange (building)"
+
+    - name: "Rifling"
+      era: "Industrial"
+      prerequisites: ["Military Science", "Ballistics"]
+      eureka: "Build coal plant"
+      unlocks:
+        - "Infantry (unit)"
+
+  modern:
+    - name: "Steel"
+      era: "Modern"
+      prerequisites: ["Rifling", "Steam Power"]
+      eureka: "Build shipyard with ironclad"
+      unlocks:
+        - "Battleship (unit)"
+        - "Eiffel Tower (wonder)"
+
+    - name: "Flight"
+      era: "Modern"
+      prerequisites: ["Industrialization", "Scientific Theory"]
+      eureka: "Build 3 industrial zones"
+      unlocks:
+        - "Biplane (unit)"
+        - "Aerodrome (district)"
+
+    - name: "Replaceable Parts"
+      era: "Modern"
+      prerequisites: ["Economics", "Steam Power"]
+      eureka: "Build 3 factories"
+      unlocks:
+        - "Machine Gun (unit)"
+
+    - name: "Electricity"
+      era: "Modern"
+      prerequisites: ["Steam Power", "Sanitation"]
+      eureka: "Build 3 industrial zones with factories"
+      unlocks:
+        - "Power Plant (building)"
+        - "Cristo Redentor (wonder)"
+
+    - name: "Radio"
+      era: "Modern"
+      prerequisites: ["Flight", "Steel"]
+      eureka: "Build aerodrome with hangar"
+      unlocks:
+        - "Fighter (unit)"
+
+    - name: "Chemistry"
+      era: "Modern"
+      prerequisites: ["Sanitation", "Rifling"]
+      eureka: "Build oil well"
+      unlocks:
+        - "Bomber (unit)"
+
+    - name: "Combustion"
+      era: "Modern"
+      prerequisites: ["Steel", "Replaceable Parts"]
+      eureka: "Extract 2 oil"
+      unlocks:
+        - "Tank (unit)"
+        - "Destroyer (unit)"
+
+    - name: "Advanced Flight"
+      era: "Modern"
+      prerequisites: ["Radio", "Chemistry"]
+      eureka: "Build 3 biplanes"
+      unlocks:
+        - "P-51 Mustang (unit)"
+
+  atomic:
+    - name: "Rocketry"
+      era: "Atomic"
+      prerequisites: ["Advanced Flight", "Chemistry"]
+      eureka: "Complete moon landing project"
+      unlocks:
+        - "Rocket Artillery (unit)"
+
+    - name: "Advanced Ballistics"
+      era: "Atomic"
+      prerequisites: ["Replaceable Parts", "Steel"]
+      eureka: "Kill air unit with anti-air gun"
+      unlocks:
+        - "Anti-Air Gun (unit)"
+
+    - name: "Combined Arms"
+      era: "Atomic"
+      prerequisites: ["Combustion", "Steel"]
+      eureka: "Build 5 corps"
+      unlocks:
+        - "Modern Armor (unit)"
+
+    - name: "Plastics"
+      era: "Atomic"
+      prerequisites: ["Combustion", "Radio"]
+      eureka: "Build 2 oil power plants"
+      unlocks:
+        - "Submarine (unit)"
+
+    - name: "Computers"
+      era: "Atomic"
+      prerequisites: ["Combined Arms", "Plastics"]
+      eureka: "Build 4 campuses with research labs"
+      unlocks:
+        - "Research Lab (building)"
+
+    - name: "Nuclear Fission"
+      era: "Atomic"
+      prerequisites: ["Advanced Ballistics", "Combined Arms"]
+      eureka: "Complete Manhattan Project"
+      unlocks:
+        - "Nuclear Submarine (unit)"
+        - "Manhattan Project (project)"
+
+    - name: "Synthetic Materials"
+      era: "Atomic"
+      prerequisites: ["Plastics", "Computers"]
+      eureka: "Build stadium"
+      unlocks:
+        - "Mobile SAM (unit)"
+
+  information:
+    - name: "Telecommunications"
+      era: "Information"
+      prerequisites: ["Computers"]
+      eureka: "Build 2 broadcast centers"
+      unlocks:
+        - "Broadcast Center (building)"
+
+    - name: "Satellites"
+      era: "Information"
+      prerequisites: ["Rocketry", "Advanced Ballistics"]
+      eureka: "Complete 2 atomic era projects"
+      unlocks:
+        - "Nuclear Device (unit)"
+
+    - name: "Guidance Systems"
+      era: "Information"
+      prerequisites: ["Rocketry", "Advanced Ballistics"]
+      eureka: "Kill jet fighter with mobile sam"
+      unlocks:
+        - "Guided Missile (unit)"
+
+    - name: "Lasers"
+      era: "Information"
+      prerequisites: ["Nuclear Fission", "Computers"]
+      eureka: "Build 2 research labs"
+      unlocks:
+        - "Jet Fighter (unit)"
+
+    - name: "Composites"
+      era: "Information"
+      prerequisites: ["Synthetic Materials", "Satellites"]
+      eureka: "Build 3 aerodromes"
+      unlocks:
+        - "Jet Bomber (unit)"
+
+    - name: "Stealth Technology"
+      era: "Information"
+      prerequisites: ["Guidance Systems", "Lasers"]
+      eureka: "Research 2 information era techs"
+      unlocks:
+        - "Stealth Bomber (unit)"
+
+    - name: "Robotics"
+      era: "Information"
+      prerequisites: ["Guidance Systems", "Satellites"]
+      eureka: "Have 7 improved aluminum"
+      unlocks:
+        - "Giant Death Robot (unit)"
+
+    - name: "Nuclear Fusion"
+      era: "Information"
+      prerequisites: ["Lasers", "Composites"]
+      eureka: "Build 3 nuclear power plants"
+      unlocks:
+        - "Thermonuclear Device (unit)"
+
+    - name: "Nanotechnology"
+      era: "Information"
+      prerequisites: ["Composites", "Stealth Technology"]
+      eureka: "Build 4 research labs with scientists"
+      unlocks:
+        - "Research agreements provide more science"
+
+  future:
+    - name: "Future Tech"
+      era: "Future"
+      prerequisites: ["Robotics", "Nuclear Fusion", "Nanotechnology"]
+      eureka: "Complete 3 information era techs"
+      unlocks:
+        - "Score bonus"
+        - "Repeatable for additional score"
+
+    - name: "Offworld Mission"
+      era: "Future"
+      prerequisites: ["Robotics", "Nuclear Fusion"]
+      eureka: "Have 5 spaceports"
+      unlocks:
+        - "Exoplanet Expedition (project)"
+        - "Science victory progress"
+
+    - name: "Seasteads"
+      era: "Future"
+      prerequisites: ["Robotics", "Nanotechnology"]
+      eureka: "Build 4 cities on different continents"
+      unlocks:
+        - "Seastead (improvement)"
+        - "Can build cities on ocean"
+
+    - name: "Global Warming Mitigation"
+      era: "Future"
+      prerequisites: ["Nuclear Fusion", "Nanotechnology"]
+      eureka: "Experience 3 climate change disasters"
+      unlocks:
+        - "Flood Barrier (improvement)"
+        - "Reduces climate change effects"

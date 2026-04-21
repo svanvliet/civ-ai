@@ -1,0 +1,250 @@
+# Civilization VI Resources
+# Strategic, Luxury, and Bonus resources
+
+strategic_resources:
+  - name: "Iron"
+    revealed_by: "Bronze Working"
+    used_for: 
+      - "Swordsman, Legion"
+      - "Knights (requires Horses + Iron)"
+      - "Man-at-Arms"
+      - "Various Medieval+ units"
+    notes: "Essential for early military units"
+
+  - name: "Horses"
+    revealed_by: "Animal Husbandry" 
+    used_for:
+      - "Heavy Chariot"
+      - "Horseman" 
+      - "Knight (requires Horses + Iron)"
+      - "Cavalry units throughout eras"
+    notes: "Key for mobile warfare units"
+
+  - name: "Niter"
+    revealed_by: "Military Engineering"
+    used_for:
+      - "Musketman"
+      - "Pike and Shot"
+      - "Renaissance era gunpowder units"
+    notes: "First gunpowder strategic resource"
+
+  - name: "Coal"
+    revealed_by: "Industrialization"
+    used_for:
+      - "Industrial zone buildings"
+      - "Coal Power Plant"
+      - "Ironclad"
+      - "Various industrial units"
+    notes: "Key industrial era resource"
+
+  - name: "Oil"
+    revealed_by: "Refining"
+    used_for:
+      - "Tank, Modern Armor"
+      - "Destroyer, Battleship"
+      - "Fighter, Bomber aircraft"
+      - "Oil Power Plant"
+    notes: "Critical for modern warfare"
+
+  - name: "Aluminum"  
+    revealed_by: "Radio"
+    used_for:
+      - "Jet Fighter, Jet Bomber"
+      - "Modern naval units"
+      - "Nuclear Submarine"
+      - "Modern/atomic era advanced units"
+    notes: "Late-game strategic resource"
+
+  - name: "Uranium"
+    revealed_by: "Combined Arms"
+    used_for:
+      - "Nuclear weapons"
+      - "Nuclear Power Plant"
+      - "Nuclear Submarine"
+    notes: "Nuclear age resource, rare but powerful"
+
+luxury_resources:
+  - name: "Diamonds"
+    amenities_effect: "+4 Amenities (distributed among cities)"
+    notes: "High-value luxury, often in hills"
+
+  - name: "Gold (Luxury)"
+    amenities_effect: "+4 Amenities"  
+    notes: "Different from Gold yield, found in hills"
+
+  - name: "Pearls"
+    amenities_effect: "+4 Amenities"
+    notes: "Coastal luxury resource"
+
+  - name: "Silver"
+    amenities_effect: "+4 Amenities"
+    notes: "Common hill luxury"
+
+  - name: "Whales" 
+    amenities_effect: "+4 Amenities"
+    notes: "Ocean luxury, good for coastal civs"
+
+  - name: "Ivory"
+    amenities_effect: "+4 Amenities" 
+    notes: "Often found near elephants"
+
+  - name: "Furs"
+    amenities_effect: "+4 Amenities"
+    notes: "Tundra/forest luxury"
+
+  - name: "Silk"
+    amenities_effect: "+4 Amenities"
+    notes: "Valuable trade luxury"
+
+  - name: "Spices"
+    amenities_effect: "+4 Amenities"
+    notes: "Rainforest/jungle luxury"
+
+  - name: "Wine"
+    amenities_effect: "+4 Amenities"
+    notes: "Must be adjacent to river or lake"
+
+  - name: "Incense"
+    amenities_effect: "+4 Amenities"
+    notes: "Desert luxury resource"
+
+  - name: "Cotton"
+    amenities_effect: "+4 Amenities"
+    notes: "Plains/grassland luxury"
+
+  - name: "Dyes"
+    amenities_effect: "+4 Amenities"
+    notes: "Forest/rainforest luxury"
+
+  - name: "Tea"
+    amenities_effect: "+4 Amenities"
+    notes: "Hills luxury resource"
+
+  - name: "Tobacco"
+    amenities_effect: "+4 Amenities" 
+    notes: "Grassland/plains luxury"
+
+  - name: "Coffee"
+    amenities_effect: "+4 Amenities"
+    notes: "Tropical luxury"
+
+  - name: "Cocoa"
+    amenities_effect: "+4 Amenities"
+    notes: "Rainforest luxury"
+
+  - name: "Sugar"
+    amenities_effect: "+4 Amenities"
+    notes: "Floodplains/marsh luxury"
+
+  - name: "Salt"
+    amenities_effect: "+4 Amenities"
+    notes: "Coastal/desert luxury"
+
+  - name: "Citrus"
+    amenities_effect: "+4 Amenities"
+    notes: "Coastal grassland luxury"
+
+  - name: "Truffles"
+    amenities_effect: "+4 Amenities"
+    notes: "Forest luxury, gourmet item"
+
+  - name: "Jade"
+    amenities_effect: "+4 Amenities"
+    notes: "Rainforest luxury"
+
+  - name: "Amber"
+    amenities_effect: "+4 Amenities"
+    notes: "Coast/forest luxury"
+
+bonus_resources:
+  - name: "Wheat"
+    yield_bonus: "+1 Food"
+    notes: "Common grassland/plains food resource"
+
+  - name: "Rice" 
+    yield_bonus: "+1 Food"
+    notes: "Marsh/floodplains food resource"
+
+  - name: "Cattle"
+    yield_bonus: "+1 Food"
+    notes: "Grassland food resource, requires pasture"
+
+  - name: "Sheep"
+    yield_bonus: "+1 Food"
+    notes: "Hills food resource, requires pasture" 
+
+  - name: "Deer"
+    yield_bonus: "+1 Food"
+    notes: "Forest food resource, requires camp"
+
+  - name: "Fish"
+    yield_bonus: "+1 Food"
+    notes: "Coast food resource, requires fishing boats"
+
+  - name: "Bananas"
+    yield_bonus: "+1 Food"
+    notes: "Rainforest food resource"
+
+  - name: "Maize"
+    yield_bonus: "+1 Food"
+    notes: "Plains food resource"
+
+  - name: "Stone"
+    yield_bonus: "+1 Production"
+    notes: "Hills production resource, requires quarry"
+
+  - name: "Copper"
+    yield_bonus: "+1 Production (+1 Gold)"
+    notes: "Hills resource, provides both yields"
+
+  - name: "Crabs"
+    yield_bonus: "+1 Food (+1 Gold)"
+    notes: "Coast resource with dual yields"
+
+resource_mechanics:
+  strategic_resource_accumulation:
+    - "Strategic resources accumulate over time in stockpile"
+    - "Base accumulation: +2 per turn for improved resources"
+    - "Enhanced by policy cards, buildings, and civilization abilities"
+    - "Units consume resources when built, not maintained"
+    - "Can trade excess strategic resources to other civilizations"
+
+  luxury_resource_distribution:
+    - "Each luxury provides +4 Amenities when improved"
+    - "Amenities distributed to cities needing them most"
+    - "Duplicates can be traded to other civilizations for different luxuries"
+    - "Each different luxury type provides amenities to different cities"
+
+  bonus_resource_benefits:
+    - "Provide immediate yield bonus when improved"
+    - "Some provide additional bonuses with specific improvements"
+    - "Can be removed by builders to place districts/wonders"
+    - "Some pantheon beliefs provide bonuses based on bonus resources"
+
+  resource_trading:
+    - "Luxury resources: Trade duplicates for different types"
+    - "Strategic resources: Trade excess for Gold or other resources"
+    - "Duration: 30 turns per trade agreement"
+    - "Requires diplomatic relationship and trade route capacity"
+
+resource_strategy:
+  early_game:
+    - "Improve luxury resources for amenities and trading"
+    - "Secure strategic resources for military units"
+    - "Food resources for city growth"
+
+  expansion:
+    - "Settle cities near clusters of resources"
+    - "Consider resource diversity for trading opportunities"
+    - "Plan for strategic resource requirements of military units"
+
+  late_game:
+    - "Secure aluminum and uranium for advanced units"
+    - "Maintain resource stockpiles for military emergencies"
+    - "Use resource trading for diplomatic relationships"
+
+  civilization_synergies:
+    - "Arabia: +1 Science per foreign city following their religion"
+    - "Russia: Extra faith/production from tundra resources"
+    - "Netherlands: Bonus gold from different terrain types"
+    - "Mali: +4 Gold from luxury/bonus resource mines"

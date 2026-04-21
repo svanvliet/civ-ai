@@ -6,7 +6,7 @@ A local AI advisor for Civilization VI that sees your screen and provides strate
 
 - **Screen-aware**: Captures the Civ VI game window and interprets the visual game state
 - **Local & private**: Runs entirely on your Mac using Ollama — no data leaves your machine
-- **Knowledge-enriched**: RAG-powered knowledge base covering leaders, techs, civics, wonders, and more
+- **Knowledge-enriched**: Comprehensive RAG-powered knowledge base with 476+ chunks covering all aspects of Civilization VI gameplay
 - **Immersive UI**: Civ VI-themed chat interface with gold accents, parchment text, and Cinzel font
 - **One-click startup**: Single command launches the game, model, and chat UI side by side
 

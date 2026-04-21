@@ -1,0 +1,190 @@
+# Civilization VI Victory Conditions
+# All victory types with requirements and strategies
+
+victory_types:
+  domination:
+    description: "Capture the original Capital of every other civilization"
+    requirements:
+      - "Control all original Capital cities of rival civilizations"
+      - "Original Capital = first city founded by each civilization"
+      - "Capitals cannot be destroyed, only captured"
+      - "Must maintain control until victory is declared"
+    
+    key_milestones:
+      - "Early military technology advantage"
+      - "First military unit upgrades (Swordsman, Crossbowman)"
+      - "Gunpowder units unlock (Musketman era)"
+      - "Industrial/Modern military technology"
+      - "Final capital conquest"
+    
+    strategies:
+      - "Rush early military technologies (Bronze Working, Iron Working)"
+      - "Build strong early military and maintain technological advantage"
+      - "Target weakest civilizations first for early capitals"
+      - "Use geography - islands, chokepoints for defensive advantages"
+      - "Maintain war support through amenities and policy cards"
+      - "Consider Fascism government for +5 Combat Strength bonus"
+
+  science:
+    description: "Complete the Science Victory projects and launch to Alpha Centauri"
+    requirements:
+      - "Research all required late-game technologies"
+      - "Build a Spaceport district"
+      - "Complete Launch Earth Satellite project"
+      - "Complete Launch Moon Landing project"  
+      - "Complete Launch Mars Colony project"
+      - "Complete Launch Exoplanet Expedition project"
+      - "All projects must be completed by the same civilization"
+
+    key_milestones:
+      - "Campus districts in every city"
+      - "Universities and Research Labs built"
+      - "Information era technologies researched"
+      - "Spaceport constructed"
+      - "Each space project completed in sequence"
+
+    strategies:
+      - "Focus heavily on Campus districts and science infrastructure"
+      - "Prioritize technologies over civics when possible"
+      - "Use Great Scientists for research bonuses and eurekas"
+      - "Build tall cities with high population for specialist slots"
+      - "Consider Korea, Babylon, or Australia for science bonuses"
+      - "Protect your space projects from military interference"
+
+  culture:
+    description: "Have more visiting tourists than any other civilization has domestic tourists"
+    requirements:
+      - "Generate Tourism through Great Works, Wonders, and improvements"
+      - "Tourism converts other civilizations' domestic tourists to visiting tourists"
+      - "Must have more visiting tourists than highest domestic tourist count"
+      - "Domestic tourists = approximately (total culture generated / 100)"
+
+    key_milestones:
+      - "Theater Square districts with Great Work slots"
+      - "Great Artists, Writers, Musicians for Great Works"
+      - "Cultural wonders (Broadway, Sydney Opera House, etc.)"
+      - "Seaside Resorts and National Parks for tourism"
+      - "Archaeological museums and artifacts"
+      - "Flight technology for tourism multiplier"
+
+    strategies:
+      - "Build Theater Squares and cultural infrastructure early"
+      - "Generate Great Artists, Writers, and Musicians consistently"
+      - "Build cultural wonders for tourism and Great Work slots"
+      - "Create National Parks in high-appeal areas"
+      - "Build Seaside Resorts on coastal tiles"
+      - "Use trade routes and open borders for tourism bonuses"
+      - "Consider France, Greece, or Brazil for cultural bonuses"
+
+  religious:
+    description: "Convert over 50% of every other civilization's cities to your religion"
+    requirements:
+      - "Found a religion (requires Great Prophet)"
+      - "Spread religion to more than half of each rival's cities"
+      - "Must maintain religious majority in target cities"
+      - "Cannot win if another player achieves different victory first"
+
+    key_milestones:
+      - "Early faith generation for Great Prophet"
+      - "Religion founded with strategic beliefs"
+      - "Holy Sites and religious infrastructure built"
+      - "Large-scale missionary/apostle production"
+      - "50%+ religious conversion of each rival civilization"
+
+    strategies:
+      - "Prioritize faith generation very early (Stonehenge, pantheons)"
+      - "Found religion with beliefs supporting religious victory"
+      - "Build many Holy Sites for faith and Great Prophet points" 
+      - "Mass produce Missionaries and Apostles for spreading"
+      - "Use Inquisitors to defend your territory from other religions"
+      - "Consider Crusade or religious military bonuses"
+      - "Arabia guarantees last Great Prophet if others are taken"
+
+  diplomatic:
+    description: "Earn enough Diplomatic Victory points through World Congress"
+    requirements:
+      - "Accumulate Diplomatic Victory points from various sources"
+      - "Win Diplomatic Victory resolutions in World Congress"
+      - "Reach the required threshold (varies by game speed/size)"
+      - "Must have most Diplomatic Victory points when vote occurs"
+
+    key_milestones:
+      - "World Congress establishment (Medieval era)"
+      - "First Diplomatic Victory point competitions"
+      - "Aid Request and Emergency participation"
+      - "City-state alliances and suzerain relationships"
+      - "Statue of Liberty wonder construction"
+      - "Final Diplomatic Victory vote winning"
+
+    strategies:
+      - "Build relationships with many city-states for suzerain bonuses"
+      - "Participate in Aid Requests and Emergencies for points"
+      - "Win Diplomatic Victory point competitions"
+      - "Build Mahabodhi Temple, Potala Palace, Statue of Liberty"
+      - "Use Diplomatic Favor effectively in World Congress voting"
+      - "Consider Canada, Sweden, or Greece for diplomatic bonuses"
+
+victory_timing:
+  typical_turns:
+    - "Online Speed (Standard): 250-330 turns"
+    - "Quick Speed: 165-220 turns" 
+    - "Epic Speed: 375-500 turns"
+    - "Marathon Speed: 750-1000 turns"
+
+  victory_order_frequency:
+    - "Science Victory: Most common in single-player"
+    - "Domination Victory: Common in aggressive games"
+    - "Cultural Victory: Moderate frequency, requires planning"
+    - "Religious Victory: Less common, timing-dependent"
+    - "Diplomatic Victory: Variable, depends on multiplayer dynamics"
+
+victory_prevention:
+  countering_science:
+    - "Spy missions to sabotage space projects"
+    - "Military conquest of cities with space projects"
+    - "Focus on your own science victory to compete"
+
+  countering_culture:
+    - "Keep borders closed to reduce tourism pressure"
+    - "Build culture and domestic tourists in your cities"
+    - "Conquer cultural cities and wonders"
+    - "Generate Great Works to compete culturally"
+
+  countering_religious:
+    - "Found your own religion early"
+    - "Use Inquisitors to remove foreign religions"
+    - "Military conquest of religious cities"
+    - "Focus on other victory types to finish first"
+
+  countering_domination:
+    - "Build strong defensive military and walls"
+    - "Form defensive alliances with other civilizations"
+    - "Focus on completing other victory types quickly"
+    - "Use geography and terrain for defensive advantages"
+
+  countering_diplomatic:
+    - "Compete for city-state influence"
+    - "Vote against diplomatic victory in World Congress"
+    - "Focus on other victory types to finish first"
+    - "Prevent aid requests and emergency participation"
+
+victory_decision_points:
+  early_game:
+    - "Choose victory focus based on starting position and resources"
+    - "Science: Prioritize Campus districts and technologies"
+    - "Culture: Focus on Theater Squares and Great People"
+    - "Religious: Rush faith generation and Great Prophet"
+    - "Domination: Build military and secure strategic resources"
+    - "Diplomatic: Meet city-states and build relationships"
+
+  mid_game:
+    - "Adapt strategy based on world situation and competitors"
+    - "Maintain infrastructure for chosen victory type"
+    - "Begin preventing rivals from achieving their victories"
+    - "Consider backup victory types if primary seems blocked"
+
+  late_game:
+    - "Sprint toward victory completion"
+    - "Actively counter rivals' victory attempts"
+    - "Use military pressure to buy time if necessary"
+    - "Focus resources entirely on victory completion"

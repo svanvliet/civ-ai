@@ -1,0 +1,286 @@
+# Civilization VI Districts
+# All district types with costs, yields, adjacencies, and buildings
+
+districts:
+  - name: "Campus"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "+2 Science per specialist"
+    adjacency_bonuses:
+      major: 
+        - "+2 Science from Mountains (each adjacent Mountain)"
+        - "+2 Science from Geothermal Fissure"
+        - "+2 Science from Reef (each adjacent Reef)"
+      minor:
+        - "+1 Science from Rainforest (each adjacent Rainforest)"
+        - "+1 Science from district (Government Plaza)"
+      standard:
+        - "+0.5 Science from other districts (each adjacent district)"
+    buildings:
+      - name: "Library"
+        effects: "+2 Science, +1 Scientist specialist slot, +2 Great Scientist points"
+      - name: "University"  
+        effects: "+4 Science, +1 Scientist specialist slot, +2 Great Scientist points"
+      - name: "Research Lab"
+        effects: "+5 Science, +1 Scientist specialist slot, +3 Great Scientist points"
+    placement_tips: "Place adjacent to Mountains for maximum adjacency. Consider Rainforest for smaller bonus. Natural Wonders like Reef provide major adjacency."
+
+  - name: "Holy Site"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "+2 Faith per specialist"
+    adjacency_bonuses:
+      major:
+        - "+2 Faith from Natural Wonders (each adjacent Natural Wonder)"
+        - "+2 Faith from Mountains (each adjacent Mountain)"
+        - "+2 Faith from Oasis"
+        - "+2 Faith from Desert"
+      minor:
+        - "+1 Faith from Forest (each adjacent Forest)"
+        - "+1 Faith from district (Government Plaza)"
+      standard:
+        - "+0.5 Faith from other districts (each adjacent district)"
+    buildings:
+      - name: "Shrine"
+        effects: "+2 Faith, +1 Prophet specialist slot, +1 Great Prophet points"
+      - name: "Temple"
+        effects: "+4 Faith, +1 Prophet specialist slot, +2 Great Prophet points, 1 Relic slot"
+      - name: "Worship Building"
+        effects: "Varies by belief chosen (Cathedral, Mosque, Pagoda, etc.)"
+    placement_tips: "Place next to Natural Wonders or Mountains for major adjacency. Desert tiles also provide major adjacency. Forest gives minor bonus."
+
+  - name: "Theater Square"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "+2 Culture per specialist"
+    adjacency_bonuses:
+      major:
+        - "+2 Culture from Wonders (each adjacent Wonder)"
+        - "+2 Culture from Pamukkale Natural Wonder"
+      minor:
+        - "+1 Culture from district (Government Plaza)"
+      standard:
+        - "+0.5 Culture from other districts (each adjacent district)"
+    buildings:
+      - name: "Amphitheater"
+        effects: "+2 Culture, +1 Artist specialist slot, +2 Great Artist points, 2 Great Work of Art or Artifact slots"
+      - name: "Art Museum or Archaeological Museum"
+        effects: "+2 Culture, +1 Artist specialist slot, +1 Great Artist points, 3 Great Work slots (type varies)"
+      - name: "Broadcast Center"
+        effects: "+4 Culture, +1 Artist specialist slot, +1 Great Artist points, 1 Great Work of Music slot"
+    placement_tips: "Build next to wonders for major adjacency bonus. Plan wonder placement around Theater Squares for maximum benefit."
+
+  - name: "Commercial Hub"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "+2 Gold per specialist"
+    adjacency_bonuses:
+      major:
+        - "+2 Gold from Rivers (each adjacent River)"
+        - "+2 Gold from Harbors (each adjacent Harbor)"
+      minor:
+        - "+1 Gold from district (Government Plaza)"
+      standard:
+        - "+0.5 Gold from other districts (each adjacent district)"
+    buildings:
+      - name: "Market"
+        effects: "+3 Gold, +1 Merchant specialist slot, +1 Great Merchant points, +1 Trade Route capacity"
+      - name: "Bank"
+        effects: "+5 Gold, +1 Merchant specialist slot, +2 Great Merchant points"
+      - name: "Stock Exchange"
+        effects: "+7 Gold, +1 Merchant specialist slot, +3 Great Merchant points"
+    placement_tips: "Place adjacent to rivers or harbors for major adjacency. Essential for trade route capacity and gold generation."
+
+  - name: "Harbor"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "+2 Gold per specialist"
+    adjacency_bonuses:
+      major:
+        - "+2 Gold from City Center (if adjacent)"
+        - "+2 Gold from Commercial Hub (each adjacent Commercial Hub)"
+      minor:
+        - "+1 Gold from district (Government Plaza)"
+        - "+1 Gold from Sea Resources (each adjacent improved sea resource)"
+      standard:
+        - "+0.5 Gold from other districts (each adjacent district)"
+    buildings:
+      - name: "Lighthouse"
+        effects: "+1 Gold, +1 Food from Coast tiles, +1 Admiral specialist slot, +1 Great Admiral points"
+      - name: "Shipyard"
+        effects: "+2 Production, +1 Admiral specialist slot, +2 Great Admiral points"
+      - name: "Seaport"  
+        effects: "+2 Gold, +1 Production, +1 Admiral specialist slot, +2 Great Admiral points, +1 Trade Route capacity"
+    placement_tips: "Must be built on Coast tiles adjacent to land. Provides trade route capacity and naval unit production. Place near Commercial Hub for major adjacency."
+
+  - name: "Encampment"
+    base_cost: "Scales with era and number of techs/civics"  
+    specialist_yield: "+2 Production per specialist"
+    adjacency_bonuses:
+      minor:
+        - "+1 Production from district (Government Plaza)"
+      standard:
+        - "+0.5 Production from other districts (each adjacent district)"
+    buildings:
+      - name: "Barracks"
+        effects: "+1 Production, +1 General specialist slot, +1 Great General points, +25% combat experience for land units trained here"
+      - name: "Armory"
+        effects: "+2 Production, +1 General specialist slot, +2 Great General points, +25% combat experience for land units trained here"
+      - name: "Military Academy"
+        effects: "+3 Production, +1 General specialist slot, +3 Great General points, +25% combat experience for land units trained here"
+    placement_tips: "Provides city defense and great general points. Trained units get combat experience bonuses. Essential for military-focused cities."
+
+  - name: "Industrial Zone"  
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "+2 Production per specialist"
+    adjacency_bonuses:
+      major:
+        - "+2 Production from Mines (each adjacent Mine)"
+        - "+2 Production from Quarries (each adjacent Quarry)" 
+        - "+2 Production from Strategic Resources (each adjacent improved Strategic Resource)"
+        - "+2 Production from Geothermal Fissure"
+        - "+2 Production from Dams (each adjacent Dam)"
+        - "+2 Production from Canals (each adjacent Canal)"
+        - "+2 Production from Aqueducts (each adjacent Aqueduct)"
+      minor:
+        - "+1 Production from district (Government Plaza)"
+      standard:
+        - "+0.5 Production from other districts (each adjacent district)"
+    buildings:
+      - name: "Workshop"
+        effects: "+2 Production, +1 Engineer specialist slot, +1 Great Engineer points"
+      - name: "Factory"
+        effects: "+3 Production, +1 Engineer specialist slot, +2 Great Engineer points, provides regional bonus to nearby cities"
+      - name: "Power Plant" 
+        effects: "+4 Production, +1 Engineer specialist slot, +3 Great Engineer points, provides power"
+    placement_tips: "Place near mines, quarries, and strategic resources for major adjacency. Aqueducts and Dams also provide major bonuses."
+
+  - name: "Entertainment Complex"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "+2 Culture per specialist"
+    adjacency_bonuses:
+      minor:
+        - "+1 Culture from district (Government Plaza)"
+      standard:
+        - "+0.5 Culture from other districts (each adjacent district)"
+    buildings:
+      - name: "Arena"
+        effects: "+1 Culture, +1 Amenity, +1 Great General points"
+      - name: "Zoo"
+        effects: "+1 Amenity, +2 Science, affects nearby cities with amenities"
+      - name: "Stadium"
+        effects: "+2 Amenities, +2 Culture, affects nearby cities with amenities"
+    placement_tips: "Provides crucial amenities for happiness. Zoo and Stadium effects extend to nearby cities."
+
+  - name: "Water Park"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "+2 Culture per specialist" 
+    adjacency_bonuses:
+      minor:
+        - "+1 Culture from district (Government Plaza)"
+      standard:
+        - "+0.5 Culture from other districts (each adjacent district)"
+    buildings:
+      - name: "Ferris Wheel"
+        effects: "+1 Culture, +1 Amenity, +1 Great General points"
+      - name: "Aquarium"
+        effects: "+1 Amenity, +2 Science, affects nearby cities"
+      - name: "Aquatics Center"
+        effects: "+2 Amenities, +2 Culture, affects nearby cities"
+    placement_tips: "Must be built on Coast. Alternative to Entertainment Complex for coastal cities."
+
+  - name: "Aerodrome"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "+2 Production per specialist"
+    adjacency_bonuses:
+      minor:
+        - "+1 Production from district (Government Plaza)"
+      standard:
+        - "+0.5 Production from other districts (each adjacent district)"
+    buildings:
+      - name: "Hangar"
+        effects: "+2 Production, +1 General specialist slot, +1 Great General points, allows air unit storage"
+      - name: "Airport"
+        effects: "+3 Production, +1 General specialist slot, +2 Great General points, additional air unit capacity"
+    placement_tips: "Essential for air warfare. Must be built on flat land. Allows air unit deployment and storage."
+
+  - name: "Spaceport"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "+2 Science per specialist"
+    adjacency_bonuses:
+      minor:
+        - "+1 Science from district (Government Plaza)"
+      standard:
+        - "+0.5 Science from other districts (each adjacent district)"
+    buildings:
+      - name: "No buildings"
+        effects: "Allows science victory projects only"
+    placement_tips: "Required for Science Victory. Must be built on flat land. Only one allowed per civilization."
+
+  - name: "Government Plaza"
+    base_cost: "Fixed cost, one per civilization"
+    specialist_yield: "No specialists"
+    adjacency_bonuses:
+      provides:
+        - "+1 to adjacent district yields (to other districts)"
+    buildings:
+      - name: "Ancestral Hall"
+        effects: "+1 Amenity, +2 Housing, 50% faster settler production"
+      - name: "Audience Chamber"
+        effects: "+4 Culture, +1 Great Artist, Musician, Writer points"
+      - name: "Warlord's Throne"
+        effects: "+4 Production, +1 Great General, Admiral points"
+      - name: "Foreign Ministry (tier 2)"
+        effects: "+4 Culture, +1 Diplomatic Favor per turn"
+      - name: "Intelligence Agency (tier 2)"  
+        effects: "+4 Production, extra spy capacity"
+      - name: "Grand Master's Chapel (tier 2)"
+        effects: "+4 Faith, faith purchases for military units"
+    placement_tips: "First district should often be Government Plaza as it provides adjacency bonus to all other districts. Choose tier 1 building based on strategy."
+
+  - name: "Neighborhood"  
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "No specialists"
+    adjacency_bonuses:
+      standard:
+        - "+0.5 Housing from other districts (each adjacent district)"
+    buildings:
+      - name: "Food Market"
+        effects: "+3 Gold, +1 Housing"
+      - name: "Shopping Mall"
+        effects: "+4 Gold, +1 Housing"
+    placement_tips: "Late-game housing solution. Provides significant housing but limited yields. Plan for maximum adjacency to other districts."
+
+  - name: "Dam"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "No specialists"
+    adjacency_bonuses:
+      provides:
+        - "+1 Production to adjacent Industrial Zones"
+        - "+2 Housing to the city"
+        - "Provides flood protection"
+    buildings:
+      - name: "Hydroelectric Dam"
+        effects: "+2 Production, provides power to city"
+    placement_tips: "Must be built on Floodplains along a river. Prevents flooding and provides housing. Major adjacency bonus to Industrial Zones."
+
+  - name: "Canal"
+    base_cost: "Scales with era and number of techs/civics"  
+    specialist_yield: "No specialists"
+    adjacency_bonuses:
+      provides:
+        - "+2 Gold to adjacent Commercial Hubs"
+        - "+1 Production to adjacent Industrial Zones"
+        - "Allows naval unit passage"
+    buildings:
+      - name: "No buildings"
+        effects: "Allows ship passage between bodies of water"
+    placement_tips: "Connects separate bodies of water for naval movement. Provides adjacency bonuses to Commercial Hubs and Industrial Zones."
+
+  - name: "Aqueduct"
+    base_cost: "Scales with era and number of techs/civics"
+    specialist_yield: "No specialists"
+    adjacency_bonuses:
+      provides:
+        - "+2 Housing if next to fresh water source"
+        - "+6 Housing if not next to fresh water"
+        - "+2 Production to adjacent Industrial Zones"
+    buildings:
+      - name: "No buildings"
+        effects: "Provides housing bonus only"
+    placement_tips: "Must be adjacent to City Center and fresh water source (River, Lake, Oasis, or Mountain). Essential for cities without fresh water access."

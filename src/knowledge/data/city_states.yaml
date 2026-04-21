@@ -1,0 +1,160 @@
+# Civilization VI City-States
+# Types and key examples with suzerain bonuses
+
+city_state_types:
+  trade:
+    suzerain_bonus_pattern: "Trade Route bonuses, Gold bonuses, Commercial Hub benefits"
+    key_examples:
+      - name: "Amsterdam"
+        suzerain_bonus: "International Trade Routes provide +1 Gold for each Luxury resource at the origin city"
+      - name: "Antananarivo"
+        suzerain_bonus: "+2 Faith and +2 Culture from each Relic, Artifact, and Great Work of Sculpture"
+      - name: "Buenos Aires"
+        suzerain_bonus: "+15% Production toward Mounted units"
+      - name: "Lisbon"
+        suzerain_bonus: "International Trade Routes provide +1 Gold and +1 Production for each Strategic resource at the origin city"
+      - name: "Samarkand"
+        suzerain_bonus: "Trade Routes provide +2 Gold for each different Luxury resource at the destination"
+
+  militaristic:
+    suzerain_bonus_pattern: "Combat bonuses, military unit bonuses, Encampment benefits"
+    key_examples:
+      - name: "Valletta"
+        suzerain_bonus: "City Center gets +2 Faith for each Encampment and Harbor specialty district in this city"
+      - name: "Akkad"
+        suzerain_bonus: "Melee and anti-cavalry units gain the ability to capture defeated units as Slaves"
+      - name: "Carthage"
+        suzerain_bonus: "All units gain +1 Movement on flat terrain in owned territory"
+      - name: "Ngazargamu"
+        suzerain_bonus: "+5 Combat Strength for all land units trained in the Capital"
+      - name: "Preslav"
+        suzerain_bonus: "+2 Combat Strength for all land units for every Encampment building in the origin city"
+
+  religious:
+    suzerain_bonus_pattern: "Faith bonuses, religious unit bonuses, Holy Site benefits"
+    key_examples:
+      - name: "Armagh"
+        suzerain_bonus: "Apostles gain +1 Spread Religion charges"
+      - name: "Kandy"  
+        suzerain_bonus: "Relics provide +2 Culture and +2 Faith (instead of +4 Faith)"
+      - name: "La Venta"
+        suzerain_bonus: "Great Works provide +2 Faith"
+      - name: "Vatican City"
+        suzerain_bonus: "Apostles and Inquisitors gain +1 Spread Religion charges and +1 Remove Heresy charges respectively"
+      - name: "Yerevan"
+        suzerain_bonus: "Apostles you train gain the Martyr promotion"
+
+  cultural:
+    suzerain_bonus_pattern: "Culture bonuses, Great Work bonuses, Theater Square benefits"
+    key_examples:
+      - name: "Kumasi"
+        suzerain_bonus: "+2 Culture and +1 Gold from each Trade Route to a different civ"
+      - name: "Mohenjo-Daro"
+        suzerain_bonus: "+3 Housing from each Aqueduct, Bath, and Dam"
+      - name: "Nan Madol"
+        suzerain_bonus: "+2 Culture from each source of Appeal to Campus and Theater Square districts"
+      - name: "Rapa Nui"
+        suzerain_bonus: "+1 Culture from every 2 Appeal on all tiles in all cities"
+      - name: "Vilnius"
+        suzerain_bonus: "+1 Production for each specialty district in the Campus or Theater Square"
+
+  scientific:
+    suzerain_bonus_pattern: "Science bonuses, technology bonuses, Campus benefits"
+    key_examples:
+      - name: "Geneva"
+        suzerain_bonus: "+15% Science in the Capital for each city-state you are Suzerain of"
+      - name: "Hattusa"  
+        suzerain_bonus: "Provides 1 of each Strategic resource that has been improved by at least 1 player in the game"
+      - name: "Palenque"
+        suzerain_bonus: "+2 Science from each Campus or Theater Square district adjacent to a Wonder"
+      - name: "Stockholm"
+        suzerain_bonus: "+1 Great Scientist point for each University, Research Lab, and Madrasa"
+      - name: "Taruga"
+        suzerain_bonus: "Iron, Horse, Coal, Oil, Aluminum, and Uranium accumulate 2 per turn (do not affect the equilibrium number)"
+
+  industrial:
+    suzerain_bonus_pattern: "Production bonuses, Industrial Zone benefits, strategic resource bonuses"  
+    key_examples:
+      - name: "Auckland"
+        suzerain_bonus: "Shallow Water tiles provide +1 Production. Cannot be built on or adjacent to Coast"
+      - name: "Babylon"
+        suzerain_bonus: "+1 Great Engineer point for each Workshop, Factory, and Research Lab"
+      - name: "Brussels"
+        suzerain_bonus: "+15% Production in the Capital for each city-state you are Suzerain of"
+      - name: "Hong Kong"
+        suzerain_bonus: "+20% Production toward City Projects in the Capital for each city-state you are Suzerain of"
+      - name: "Newcastle"
+        suzerain_bonus: "+3 Production and +1 Amenity from each Entertainment Complex and Water Park district"
+
+envoy_mechanics:
+  earning_envoys:
+    - "Completing city-state quests"
+    - "Meeting city-states first time (+1 Envoy)"
+    - "Government Plaza buildings (various amounts)"
+    - "Some policy cards and leader abilities"
+    - "Diplomatic victory point competitions"
+    - "Aid requests and emergencies"
+
+  envoy_thresholds:
+    - "1 Envoy: Gain the city-state's unique bonus"
+    - "3 Envoys: Become Suzerain and gain suzerain bonus"
+    - "6+ Envoys: Higher threshold for maintaining Suzerain status"
+
+  suzerain_benefits:
+    - "Gain all of the city-state's unique bonuses"
+    - "Can levy the city-state's military units"
+    - "Diplomatic favor from some city-state types"
+    - "Various policy cards provide bonuses per Suzerain relationship"
+
+strategic_considerations:
+  early_game:
+    - "Meet city-states for free envoys"
+    - "Complete early quests for additional envoys"
+    - "Consider city-state bonuses when settling cities nearby"
+
+  government_synergy:
+    - "Classical Republic: +2 Great People points (works well with scientific city-states)"
+    - "Merchant Republic: Gold bonuses synergize with trade city-states"
+    - "Democracy: Extra diplomatic policies for city-state bonuses"
+
+  victory_synergy:
+    - "Science Victory: Stockholm, Geneva, Hattusa for research bonuses"
+    - "Culture Victory: Kumasi, Vilnius, cultural city-states for tourism"
+    - "Religious Victory: Vatican City, Armagh for religious unit bonuses"
+    - "Diplomatic Victory: All suzerain relationships provide diplomatic favor"
+
+  city_state_competition:
+    - "Monitor other civilizations' envoy counts"
+    - "Use policy cards to maintain suzerain status"
+    - "Prioritize high-value city-states for your strategy"
+    - "Emergency aid can swing suzerain status quickly"
+
+quest_types:
+  exploration:
+    - "Find Natural Wonder"
+    - "Find other civilizations" 
+    - "Meet city-states"
+
+  military:
+    - "Kill barbarians near city-state"
+    - "Destroy barbarian outpost"
+    - "Use specific unit types in combat"
+
+  economic:
+    - "Send Trade Route to city-state"
+    - "Build specific districts or buildings"
+    - "Acquire luxury or strategic resources"
+
+  religious:
+    - "Convert city-state to your religion"
+    - "Build religious units or buildings"
+
+  cultural:
+    - "Build wonders or great works"
+    - "Generate great people"
+    - "Achieve cultural milestones"
+
+  late_game:
+    - "Complete space projects"
+    - "Build late-game districts"
+    - "Achieve victory condition progress"

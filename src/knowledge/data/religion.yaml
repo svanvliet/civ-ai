@@ -1,0 +1,232 @@
+# Civilization VI Religion System
+# Beliefs and religious mechanics
+
+pantheon_beliefs:
+  - name: "City Patron Goddess"
+    effect: "+25% district production in cities without a specialty district"
+
+  - name: "Dance of the Aurora" 
+    effect: "Holy Site districts get +1 Faith from adjacent Tundra tiles"
+
+  - name: "Desert Folklore"
+    effect: "Holy Site districts get +1 Faith from adjacent Desert tiles"
+
+  - name: "Divine Spark"
+    effect: "+1 Great Person point from Holy Site, Campus, and Theater Square districts"
+
+  - name: "Earth Goddess"
+    effect: "+2 Faith from tiles with Charming or Breathtaking Appeal"
+
+  - name: "Fertility Rites"
+    effect: "+10% growth rate in cities with at least 2 population"
+
+  - name: "Fire Goddess"
+    effect: "+2 Faith from volcanic soil, +1 Production from Copper and Silver"
+
+  - name: "Goddess of Festivals"
+    effect: "+1 Culture from Luxury resources"
+
+  - name: "Goddess of the Harvest"
+    effect: "+1 Faith from Bananas, Citrus, Cotton, Sugar, Tea, Tobacco, Wine"
+
+  - name: "Goddess of the Hunt"
+    effect: "+1 Food and +1 Production from Camps"
+
+  - name: "God of Creation"
+    effect: "+1 Production from Pastures"
+
+  - name: "God of the Forge"
+    effect: "+25% Production towards Ancient and Classical military units"
+
+  - name: "God of the Open Sky"
+    effect: "+1 Culture from Pastures"
+
+  - name: "God of War"
+    effect: "Earn Faith when defeating units (+50% of Combat Strength)"
+
+  - name: "Initiation Rites"
+    effect: "+50 Faith when a Barbarian Outpost is cleared"
+
+  - name: "Lady of the Reeds and Marshes"
+    effect: "+2 Production from Marsh, Oasis, and Desert Floodplains"
+
+  - name: "Monument to the Gods"
+    effect: "+15% Production towards Ancient and Classical Wonders"
+
+  - name: "One with Nature"
+    effect: "Holy Site districts get major adjacency bonuses from Natural Wonders"
+
+  - name: "Oral Tradition"
+    effect: "+1 Culture from Banana, Citrus, Cotton, Dyes, Furs, Ivory, Silk, Silver, Sugar, Tea, Tobacco, Whales, Wine"
+
+  - name: "Religious Idols"
+    effect: "+2 Faith from Luxury and Bonus resources in Rainforest, Marsh, and Desert"
+
+  - name: "River Goddess"
+    effect: "+2 Amenities and +2 Housing to cities if they have a Holy Site district adjacent to a River"
+
+  - name: "Sacred Path"
+    effect: "+1 Culture from Rainforest tiles"
+
+  - name: "Stone Circles"
+    effect: "+2 Faith from Quarries"
+
+founder_beliefs:
+  - name: "Church Property"
+    effect: "+2 Gold for each city following this religion"
+
+  - name: "Cross-Cultural Dialogue"
+    effect: "+1 Science for each city following this religion that also follows another religion"
+
+  - name: "Lay Ministry"
+    effect: "Campus and Theater Square districts gain Faith adjacency bonuses (same as Holy Site adjacencies)"
+
+  - name: "Pilgrimage"
+    effect: "+2 Faith for each city following this religion in foreign civilizations"
+
+  - name: "Papal Primacy"
+    effect: "+1 Diplomatic Favor for every 4 cities following this religion (including cities of other civilizations)"
+
+  - name: "Peace Loving"
+    effect: "+1 Amenity in cities following this religion for each Holy Site district"
+
+  - name: "Stewardship"
+    effect: "Campus, Commercial Hub, Harbor, and Industrial Zone districts in cities following this religion can be purchased with Faith"
+
+  - name: "Tithe"
+    effect: "+1 Gold for every 4 followers of this religion"
+
+  - name: "World Church"
+    effect: "+1 Culture for every 5 cities following this religion (including cities of other civilizations)"
+
+follower_beliefs:
+  - name: "Choral Music"
+    effect: "Shrines and Temples provide Culture equal to their intrinsic Faith output"
+
+  - name: "Divine Inspiration"
+    effect: "All Wonder production receives +15% Production"
+
+  - name: "Feed the World"
+    effect: "Shrines and Temples provide +3 Food"
+
+  - name: "Jesuit Education"
+    effect: "Campus and Theater Square districts can be purchased with Faith"
+
+  - name: "Religious Community"
+    effect: "Shrines and Temples provide +2 Housing"
+
+  - name: "Reliquaries"
+    effect: "Relics provide +8 Faith (instead of +4 Faith)"
+
+  - name: "Religious Art"
+    effect: "+1 Culture for every 2 Great Work of Art, Artifact, or Relic in cities following this religion"
+
+  - name: "Work Ethic"
+    effect: "Holy Site districts provide Production equal to their Faith output"
+
+  - name: "Zen Meditation"
+    effect: "Holy Sites provide +1 Amenity"
+
+enhancer_beliefs:
+  - name: "Crusade"
+    effect: "Combat units gain +10 Combat Strength vs players following other religions"
+
+  - name: "Defender of the Faith"
+    effect: "Combat units gain +10 Combat Strength when fighting in or adjacent to cities that follow this religion"
+
+  - name: "Holy Order"
+    effect: "Missionaries and Apostles are 30% cheaper to purchase"
+
+  - name: "Itinerant Preachers"
+    effect: "Religion spreads to cities 30% further away"
+
+  - name: "Just War"
+    effect: "May purchase Inquisitors with Faith. Inquisitors may attack units"
+
+  - name: "Missionary Zeal"
+    effect: "Religious units ignore movement penalties from terrain and features"
+
+  - name: "Scripture"
+    effect: "+100% Faith from Holy Site district adjacency bonuses"
+
+worship_beliefs:
+  - name: "Cathedral"
+    effect: "Buildable in cities with Temples. +3 Faith, +1 Great Work of Religious Art slot"
+
+  - name: "Dar-e-Mehr"
+    effect: "Buildable in cities with Temples. +3 Faith, +1 Great Prophet Point"
+
+  - name: "Gurdwara"
+    effect: "Buildable in cities with Temples. +3 Faith, +2 Food"
+
+  - name: "Meeting House"
+    effect: "Buildable in cities with Temples. +3 Faith, +2 Production"
+
+  - name: "Mosque"
+    effect: "Buildable in cities with Temples. +3 Faith, +1 Great Work of Religious Art slot"
+
+  - name: "Pagoda"
+    effect: "Buildable in cities with Temples. +3 Faith, +1 Amenity"
+
+  - name: "Stupa"
+    effect: "Buildable in cities with Temples. +3 Faith, +1 Great Work of Religious Art slot"
+
+  - name: "Synagogue"
+    effect: "Buildable in cities with Temples. +3 Faith, +1 Great Work of Religious Art slot"
+
+  - name: "Wat"
+    effect: "Buildable in cities with Temples. +3 Faith, +2 Science"
+
+religious_units:
+  - name: "Missionary"
+    effects: "Spreads religion to other cities. 3 charges of Spread Religion by default"
+    
+  - name: "Apostle"
+    effects: "Strong religious unit. 3 charges of Spread Religion. Can engage in theological combat. Gains promotions"
+
+  - name: "Inquisitor"  
+    effects: "Removes other religions from your cities. Provides +10 theological combat in adjacent tiles"
+
+  - name: "Guru"
+    effects: "Heals religious units. Spreads religion to barbarians"
+
+religious_victory:
+  requirements:
+    - "Convert over 50% of every civilization's cities to your religion"
+    - "Must maintain religious majority in your own cities"
+    - "Other players can win other victory types to prevent religious victory"
+
+  strategy:
+    - "Found religion early with Stonehenge or early faith generation"
+    - "Build lots of Holy Sites and faith infrastructure"
+    - "Choose beliefs that support religious unit production and spread"
+    - "Defend your religion with Inquisitors in your territory"
+    - "Use Apostles for theological combat against other religions"
+    - "Consider Crusade or Defender of the Faith for military backing"
+
+theological_combat:
+  mechanics:
+    - "Only between religious units (Apostles vs Apostles/Inquisitors)"
+    - "Winner spreads religion, loser dies and may become Relic"
+    - "Combat strength based on unit promotion and nearby support"
+    - "Inquisitors provide +10 combat strength to adjacent religious units"
+
+  promotions:
+    - "Apostle promotions gained when purchasing with Faith"
+    - "Various combat, spread, and utility bonuses available"
+    - "Mont St. Michel wonder gives all Apostles Martyr promotion"
+
+great_prophets:
+  mechanics:
+    - "First civilization to earn Great Prophet founds a religion"
+    - "Limited number available per game (usually 7-8)"
+    - "Arabia gets the last Great Prophet automatically"
+    - "Can spread religion, build Holy Site improvements, or launch Inquisition"
+
+faith_economy:
+  faith_purchases:
+    - "Religious units (Missionary, Apostle, Inquisitor)"
+    - "Great People with Jesuit Education or similar beliefs"
+    - "Districts and buildings with certain beliefs"
+    - "Military units with Theocracy government or Grand Master's Chapel"
+    - "Naturalists and Rock Bands in late game"

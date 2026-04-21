@@ -1,0 +1,523 @@
+# Civilization VI Units
+# Key military and civilian units with stats and abilities
+
+units:
+  # Ancient Era Military
+  - name: "Warrior"
+    era: "Ancient"
+    type: "Melee"
+    combat_strength: 20
+    movement: 2
+    range: null
+    special_abilities: "Starting unit for most civilizations"
+    upgrade_path: "Swordsman → Man-at-Arms → Musketman → Infantry → Mechanized Infantry"
+
+  - name: "Slinger"
+    era: "Ancient"
+    type: "Ranged"
+    combat_strength: 5
+    ranged_strength: 15
+    movement: 2
+    range: 1
+    special_abilities: "Early ranged unit, good for barbarian clearing"
+    upgrade_path: "Archer → Crossbowman → Field Cannon → Machine Gun → Modern AT"
+
+  - name: "Scout"
+    era: "Ancient"
+    type: "Recon"
+    combat_strength: 10
+    movement: 3
+    range: null
+    special_abilities: "+1 Sight. Immune to sight reduction. Can enter rival territory without declaring war."
+    upgrade_path: "Skirmisher → Ranger → Special Forces"
+
+  - name: "Archer"
+    era: "Ancient"
+    type: "Ranged"
+    combat_strength: 15
+    ranged_strength: 25
+    movement: 2
+    range: 2
+    special_abilities: "First proper ranged unit. Cannot capture cities."
+    upgrade_path: "Crossbowman → Field Cannon → Machine Gun → Modern AT"
+
+  - name: "Spearman"
+    era: "Ancient"
+    type: "Anti-Cavalry"
+    combat_strength: 25
+    movement: 2
+    range: null
+    special_abilities: "+10 Combat Strength vs cavalry. Battering Ram support."
+    upgrade_path: "Pikeman → Pike and Shot → AT Crew → Modern AT"
+
+  - name: "Heavy Chariot"
+    era: "Ancient"
+    type: "Heavy Cavalry"
+    combat_strength: 28
+    movement: 2
+    range: null
+    special_abilities: "Early cavalry unit. Requires Horses."
+    upgrade_path: "Knight → Cuirassier → Tank → Modern Armor"
+
+  - name: "Swordsman"
+    era: "Ancient"
+    type: "Melee"
+    combat_strength: 36
+    movement: 2
+    range: null
+    special_abilities: "Strong ancient melee unit. Requires Iron."
+    upgrade_path: "Man-at-Arms → Musketman → Infantry → Mechanized Infantry"
+
+  - name: "Horseman"
+    era: "Ancient"
+    type: "Light Cavalry"
+    combat_strength: 36
+    movement: 4
+    range: null
+    special_abilities: "Fast movement. Requires Horses. Good for harassment."
+    upgrade_path: "Courser → Cavalry → Helicopter"
+
+  - name: "Battering Ram"
+    era: "Ancient"
+    type: "Siege Support"
+    combat_strength: 0
+    movement: 2
+    range: null
+    special_abilities: "Allows melee and anti-cavalry units to deal full damage to Ancient and Classical walls."
+    upgrade_path: "Siege Tower → Medic"
+
+  # Classical Era Military
+  - name: "Quadrireme"
+    era: "Classical"
+    type: "Naval Melee"
+    combat_strength: 35
+    movement: 3
+    range: null
+    special_abilities: "Classical era naval unit. Can attack coastal units."
+    upgrade_path: "Frigate → Ironclad → Destroyer → Modern Destroyer"
+
+  - name: "Catapult"
+    era: "Classical"
+    type: "Siege"
+    combat_strength: 25
+    ranged_strength: 35
+    movement: 2
+    range: 2
+    special_abilities: "Cannot move and attack same turn. Effective vs city defenses."
+    upgrade_path: "Trebuchet → Bombard → Artillery → Rocket Artillery"
+
+  # Medieval Era Military
+  - name: "Man-at-Arms"
+    era: "Medieval"
+    type: "Melee"
+    combat_strength: 45
+    movement: 2
+    range: null
+    special_abilities: "Medieval melee upgrade. Good Combat Strength for era."
+    upgrade_path: "Musketman → Infantry → Mechanized Infantry"
+
+  - name: "Crossbowman"
+    era: "Medieval"
+    type: "Ranged"
+    combat_strength: 25
+    ranged_strength: 40
+    movement: 2
+    range: 2
+    special_abilities: "Medieval ranged upgrade. Strong against earlier units."
+    upgrade_path: "Field Cannon → Machine Gun → Modern AT"
+
+  - name: "Knight"
+    era: "Medieval"
+    type: "Heavy Cavalry"
+    combat_strength: 50
+    movement: 4
+    range: null
+    special_abilities: "Powerful medieval cavalry. Requires Horses and Iron."
+    upgrade_path: "Cuirassier → Tank → Modern Armor"
+
+  - name: "Pikeman"
+    era: "Medieval"
+    type: "Anti-Cavalry"
+    combat_strength: 41
+    movement: 2
+    range: null
+    special_abilities: "+10 Combat Strength vs cavalry units."
+    upgrade_path: "Pike and Shot → AT Crew → Modern AT"
+
+  - name: "Trebuchet"
+    era: "Medieval"
+    type: "Siege"
+    combat_strength: 25
+    ranged_strength: 45
+    movement: 2
+    range: 2
+    special_abilities: "Upgraded catapult. Cannot move and attack same turn."
+    upgrade_path: "Bombard → Artillery → Rocket Artillery"
+
+  # Renaissance Era Military
+  - name: "Musketman"
+    era: "Renaissance"
+    type: "Melee"
+    combat_strength: 55
+    movement: 2
+    range: null
+    special_abilities: "First gunpowder unit. Requires Niter."
+    upgrade_path: "Infantry → Mechanized Infantry"
+
+  - name: "Frigate"
+    era: "Renaissance"
+    type: "Naval Ranged"
+    combat_strength: 45
+    ranged_strength: 55
+    movement: 4
+    range: 2
+    special_abilities: "First naval ranged unit. Cannot attack land units. Can attack cities."
+    upgrade_path: "Ironclad → Destroyer → Modern Destroyer"
+
+  - name: "Privateer"
+    era: "Renaissance"
+    type: "Naval Raider"
+    combat_strength: 50
+    movement: 4
+    range: null
+    special_abilities: "Can capture enemy trade units. Coastal raiding."
+    upgrade_path: "Submarine → Nuclear Submarine"
+
+  - name: "Pike and Shot"
+    era: "Renaissance"
+    type: "Anti-Cavalry"
+    combat_strength: 50
+    movement: 2
+    range: null
+    special_abilities: "+10 Combat Strength vs cavalry. Requires Niter."
+    upgrade_path: "AT Crew → Modern AT"
+
+  # Industrial Era Military
+  - name: "Line Infantry"
+    era: "Industrial"
+    type: "Melee"
+    combat_strength: 65
+    movement: 2
+    range: null
+    special_abilities: "Industrial era frontline unit."
+    upgrade_path: "Infantry → Mechanized Infantry"
+
+  - name: "Field Cannon"
+    era: "Industrial"
+    type: "Ranged"
+    combat_strength: 40
+    ranged_strength: 60
+    movement: 2
+    range: 2
+    special_abilities: "Can move and attack same turn. Mobile artillery."
+    upgrade_path: "Machine Gun → Modern AT"
+
+  - name: "Ironclad"
+    era: "Industrial"
+    type: "Naval Ranged"
+    combat_strength: 55
+    ranged_strength: 70
+    movement: 4
+    range: 2
+    special_abilities: "Armored naval unit. Strong against earlier ships."
+    upgrade_path: "Destroyer → Modern Destroyer"
+
+  - name: "Cuirassier"
+    era: "Industrial"
+    type: "Heavy Cavalry"
+    combat_strength: 62
+    movement: 4
+    range: null
+    special_abilities: "Industrial heavy cavalry. Requires Horses."
+    upgrade_path: "Tank → Modern Armor"
+
+  # Modern Era Military
+  - name: "Infantry"
+    era: "Modern"
+    type: "Melee"
+    combat_strength: 75
+    movement: 2
+    range: null
+    special_abilities: "Modern frontline infantry."
+    upgrade_path: "Mechanized Infantry"
+
+  - name: "Machine Gun"
+    era: "Modern"
+    type: "Ranged"
+    combat_strength: 60
+    ranged_strength: 85
+    movement: 2
+    range: 2
+    special_abilities: "Very strong ranged attack. Defensive bonuses."
+    upgrade_path: "Modern AT"
+
+  - name: "Tank"
+    era: "Modern"
+    type: "Heavy Cavalry"
+    combat_strength: 85
+    movement: 4
+    range: null
+    special_abilities: "Powerful armored unit. Requires Oil."
+    upgrade_path: "Modern Armor"
+
+  - name: "Battleship"
+    era: "Modern"
+    type: "Naval Ranged"
+    combat_strength: 70
+    ranged_strength: 90
+    movement: 4
+    range: 3
+    special_abilities: "+17 Combat Strength vs naval units. Long range."
+    upgrade_path: "Missile Cruiser"
+
+  - name: "Biplane"
+    era: "Modern"
+    type: "Air Fighter"
+    combat_strength: 60
+    ranged_strength: 60
+    movement: 1
+    range: 4
+    special_abilities: "First air unit. Must return to Aerodrome/Carrier after combat."
+    upgrade_path: "Fighter → Jet Fighter"
+
+  - name: "Bomber"
+    era: "Modern"
+    type: "Air Bomber"
+    combat_strength: 45
+    ranged_strength: 75
+    movement: 1
+    range: 6
+    special_abilities: "Long range bombing. Good vs cities and ground units."
+    upgrade_path: "Jet Bomber → Stealth Bomber"
+
+  # Atomic Era Military
+  - name: "Modern Armor"
+    era: "Atomic"
+    type: "Heavy Cavalry"
+    combat_strength: 95
+    movement: 4
+    range: null
+    special_abilities: "Advanced tank. High mobility and strength."
+    upgrade_path: "Giant Death Robot"
+
+  - name: "Fighter"
+    era: "Atomic"
+    type: "Air Fighter"
+    combat_strength: 75
+    ranged_strength: 75
+    movement: 1
+    range: 5
+    special_abilities: "Air superiority fighter. Intercepts enemy air units."
+    upgrade_path: "Jet Fighter"
+
+  - name: "Submarine"
+    era: "Atomic"
+    type: "Naval Raider"
+    combat_strength: 75
+    movement: 3
+    range: null
+    special_abilities: "Hidden unless adjacent to other units. Can see other subs."
+    upgrade_path: "Nuclear Submarine"
+
+  - name: "Anti-Tank Crew"
+    era: "Atomic"
+    type: "Anti-Cavalry"
+    combat_strength: 75
+    movement: 2
+    range: null
+    special_abilities: "+10 Combat Strength vs cavalry and armor units."
+    upgrade_path: "Modern AT"
+
+  # Information Era Military
+  - name: "Mechanized Infantry"
+    era: "Information"
+    type: "Melee"
+    combat_strength: 85
+    movement: 3
+    range: null
+    special_abilities: "Fast modern infantry. +1 Movement."
+    upgrade_path: "None"
+
+  - name: "Jet Fighter"
+    era: "Information"
+    type: "Air Fighter"
+    combat_strength: 90
+    ranged_strength: 90
+    movement: 1
+    range: 6
+    special_abilities: "Advanced air superiority. High interception."
+    upgrade_path: "None"
+
+  - name: "Nuclear Submarine"
+    era: "Information"
+    type: "Naval Raider"
+    combat_strength: 85
+    movement: 4
+    range: null
+    special_abilities: "Can carry nuclear weapons. Hidden movement."
+    upgrade_path: "None"
+
+  - name: "Stealth Bomber"
+    era: "Information"
+    type: "Air Bomber"
+    combat_strength: 65
+    ranged_strength: 100
+    movement: 1
+    range: 8
+    special_abilities: "Cannot be intercepted. Very long range."
+    upgrade_path: "None"
+
+  - name: "Giant Death Robot"
+    era: "Information"
+    type: "Heavy Cavalry"
+    combat_strength: 150
+    movement: 3
+    range: null
+    special_abilities: "Ultimate ground unit. Extremely expensive but powerful."
+    upgrade_path: "None"
+
+  # Civilian Units
+  - name: "Builder"
+    era: "Ancient"
+    type: "Civilian"
+    combat_strength: 0
+    movement: 2
+    range: null
+    special_abilities: "Builds improvements and removes features. Has build charges (usually 3)."
+    upgrade_path: "None"
+
+  - name: "Settler"
+    era: "Ancient"
+    type: "Civilian"
+    combat_strength: 0
+    movement: 2
+    range: null
+    special_abilities: "Founds new cities. Heavily defended by escorting units."
+    upgrade_path: "None"
+
+  - name: "Trader"
+    era: "Ancient"
+    type: "Civilian"
+    combat_strength: 0
+    movement: 1
+    range: null
+    special_abilities: "Establishes trade routes between cities. Creates roads."
+    upgrade_path: "None"
+
+  - name: "Missionary"
+    era: "Classical"
+    type: "Religious"
+    combat_strength: 0
+    movement: 4
+    range: null
+    special_abilities: "Spreads religion to cities. Has spread religion charges."
+    upgrade_path: "None"
+
+  - name: "Apostle"
+    era: "Classical"
+    type: "Religious"
+    combat_strength: 0
+    movement: 4
+    range: null
+    special_abilities: "Strong religious unit. Can engage in theological combat. Has promotions."
+    upgrade_path: "None"
+
+  - name: "Inquisitor"
+    era: "Medieval"
+    type: "Religious"
+    combat_strength: 0
+    movement: 4
+    range: null
+    special_abilities: "Removes other religions from your cities. Protects against conversion."
+    upgrade_path: "None"
+
+  - name: "Great General"
+    era: "Variable"
+    type: "Great Person"
+    combat_strength: 0
+    movement: 4
+    range: null
+    special_abilities: "+5 Combat Strength to adjacent land units. Can retire for various bonuses."
+    upgrade_path: "None"
+
+  - name: "Great Admiral"
+    era: "Variable"
+    type: "Great Person"
+    combat_strength: 0
+    movement: 5
+    range: null
+    special_abilities: "+5 Combat Strength to adjacent naval units. Can retire for various bonuses."
+    upgrade_path: "None"
+
+  - name: "Military Engineer"
+    era: "Medieval"
+    type: "Support"
+    combat_strength: 0
+    movement: 2
+    range: null
+    special_abilities: "Builds forts, roads, airstrips. Can rush production on districts."
+    upgrade_path: "None"
+
+  - name: "Spy"
+    era: "Renaissance"
+    type: "Civilian"
+    combat_strength: 0
+    movement: 0
+    range: null
+    special_abilities: "Conducts espionage missions in foreign cities. Invisible to most units."
+    upgrade_path: "None (gains promotions)"
+
+  - name: "Archaeologist"
+    era: "Industrial"
+    type: "Civilian"
+    combat_strength: 0
+    movement: 4
+    range: null
+    special_abilities: "Creates artifacts from antiquity sites. Provides culture and tourism."
+    upgrade_path: "None"
+
+  - name: "Naturalist"
+    era: "Modern"
+    type: "Civilian"
+    combat_strength: 0
+    movement: 4
+    range: null
+    special_abilities: "Creates National Parks from valid diamond-shaped plots of appealing land."
+    upgrade_path: "None"
+
+  # Support Units  
+  - name: "Medic"
+    era: "Industrial"
+    type: "Support"
+    combat_strength: 0
+    movement: 2
+    range: null
+    special_abilities: "Heals adjacent units. Upgraded from Siege Tower."
+    upgrade_path: "None"
+
+  - name: "Supply Convoy"
+    era: "Modern"
+    type: "Support"
+    combat_strength: 0
+    movement: 2
+    range: null
+    special_abilities: "Provides healing and movement bonuses to adjacent units."
+    upgrade_path: "None"
+
+  - name: "Observation Balloon"
+    era: "Industrial"
+    type: "Support"
+    combat_strength: 0
+    movement: 1
+    range: null
+    special_abilities: "Increases range of adjacent siege units by 1."
+    upgrade_path: "Drone"
+
+  - name: "Drone"
+    era: "Information"
+    type: "Support"
+    combat_strength: 0
+    movement: 1
+    range: null
+    special_abilities: "Advanced reconnaissance. Reveals enemy units in large radius."
+    upgrade_path: "None"

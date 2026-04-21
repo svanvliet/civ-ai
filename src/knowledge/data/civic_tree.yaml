@@ -1,0 +1,439 @@
+# Civilization VI Civic Tree
+# Organized by era with prerequisites, inspirations, and unlocks
+
+civic_tree:
+  ancient:
+    - name: "Code of Laws"
+      era: "Ancient"
+      prerequisites: []
+      inspiration: "Found a pantheon"
+      unlocks:
+        - "Chiefdom (government)"
+        - "Oligarchy (government)"
+        - "Autocracy (government)"
+        - "Policy cards system"
+
+    - name: "Craftsmanship"
+      era: "Ancient"
+      prerequisites: []
+      inspiration: "Improve 3 tiles"
+      unlocks:
+        - "Agoge (military policy)"
+        - "Caravansary (economic policy)"
+        - "God King (economic policy)"
+
+    - name: "Early Empire"
+      era: "Ancient"
+      prerequisites: ["Code of Laws"]
+      inspiration: "Have a population of at least 6"
+      unlocks:
+        - "Settlers cost population but build faster"
+        - "Colonization (economic policy)"
+        - "Ilkum (economic policy)"
+        - "Urban Planning (economic policy)"
+
+    - name: "Foreign Trade"
+      era: "Ancient"
+      prerequisites: ["Craftsmanship"]
+      inspiration: "Meet another civilization"
+      unlocks:
+        - "Trade route capacity"
+        - "Land survey (economic policy)"
+
+    - name: "Military Tradition"
+      era: "Ancient"
+      prerequisites: ["Craftsmanship"]
+      inspiration: "Kill a unit with a Slinger"
+      unlocks:
+        - "Discipline (military policy)"
+        - "Oligarchy government"
+
+    - name: "State Workforce"
+      era: "Ancient"
+      prerequisites: ["Craftsmanship"]
+      inspiration: "Build a district"
+      unlocks:
+        - "Corvée (economic policy)"
+
+    - name: "Mysticism"
+      era: "Ancient"
+      prerequisites: ["Foreign Trade", "Military Tradition"]
+      inspiration: "Found a pantheon"
+      unlocks:
+        - "Inspiration (great person policy)"
+        - "Revelation (great person policy)"
+
+  classical:
+    - name: "Political Philosophy"
+      era: "Classical"
+      prerequisites: ["State Workforce", "Early Empire"]
+      inspiration: "Meet 3 city-states"
+      unlocks:
+        - "Republic (government)"
+        - "Merchant Republic (government)"
+        - "Classical Republic (government)"
+        - "Praetorium (military policy)"
+
+    - name: "Drama and Poetry"
+      era: "Classical"
+      prerequisites: ["Early Empire"]
+      inspiration: "Build a wonder"
+      unlocks:
+        - "Natural Philosophy (great person policy)"
+
+    - name: "Military Training"
+      era: "Classical"
+      prerequisites: ["Military Tradition", "Games and Recreation (tech)"]
+      inspiration: "Build an encampment"
+      unlocks:
+        - "Bastions (military policy)"
+        - "Conscription (military policy)"
+
+    - name: "Theology"
+      era: "Classical"
+      prerequisites: ["Mysticism", "Drama and Poetry"]
+      inspiration: "Found a religion"
+      unlocks:
+        - "Simultaneum (diplomatic policy)"
+        - "Religious Orders (economic policy)"
+
+    - name: "Recorded History"
+      era: "Classical"
+      prerequisites: ["Political Philosophy", "Drama and Poetry"]
+      inspiration: "Have 2 Campus districts"
+      unlocks:
+        - "Strategos (great person policy)"
+
+    - name: "Defensive Tactics"
+      era: "Classical"
+      prerequisites: ["Games and Recreation (tech)", "Military Training"]
+      inspiration: "Build Ancient Walls"
+      unlocks:
+        - "Limes (military policy)"
+        - "Twilight Valor (military policy)"
+
+  medieval:
+    - name: "Civil Service"
+      era: "Medieval"
+      prerequisites: ["Defensive Tactics", "Recorded History"]
+      inspiration: "Grow a city to 10 population"
+      unlocks:
+        - "Monarchy (government)"
+        - "Merchant Republic (government)"
+        - "Theocracy (government)"
+        - "Feudal Contract (economic policy)"
+        - "Manorialism (economic policy)"
+
+    - name: "Theology"
+      era: "Medieval"
+      prerequisites: ["Recorded History"]
+      inspiration: "Build 2 temples"
+      unlocks:
+        - "Holy Orders (military policy)"
+
+    - name: "Naval Tradition"
+      era: "Medieval"
+      prerequisites: ["Defensive Tactics"]
+      inspiration: "Build 2 galleys"
+      unlocks:
+        - "Navigation (economic policy)"
+        - "Press Gangs (military policy)"
+
+    - name: "Medieval Faires"
+      era: "Medieval"
+      prerequisites: ["Civil Service"]
+      inspiration: "Build 4 trade routes"
+      unlocks:
+        - "Trade Confederation (economic policy)"
+        - "Guilds (economic policy)"
+
+    - name: "Guilds"
+      era: "Medieval"
+      prerequisites: ["Civil Service"]
+      inspiration: "Build 2 markets"
+      unlocks:
+        - "Craftsmen (economic policy)"
+        - "Professional Army (military policy)"
+
+    - name: "Divine Right"
+      era: "Medieval"
+      prerequisites: ["Civil Service", "Theology"]
+      inspiration: "Build 2 temples and adopt Theocracy"
+      unlocks:
+        - "Machiavellianism (diplomatic policy)"
+        - "Religious Orders (economic policy)"
+
+  renaissance:
+    - name: "Humanism"
+      era: "Renaissance"
+      prerequisites: ["Medieval Faires", "Guilds"]
+      inspiration: "Build 2 universities"
+      unlocks:
+        - "Free Inquiry (great person policy)"
+        - "Reformed Church (economic policy)"
+
+    - name: "Diplomatic Service"
+      era: "Renaissance"
+      prerequisites: ["Guilds", "Divine Right"]
+      inspiration: "Meet all civilizations and city-states on the map"
+      unlocks:
+        - "Containment (diplomatic policy)"
+        - "Diplomatic League (diplomatic policy)"
+
+    - name: "Reformed Church"
+      era: "Renaissance"
+      prerequisites: ["Guilds", "Divine Right"]
+      inspiration: "Launch inquisition with 2 apostles"
+      unlocks:
+        - "Simultaneum (diplomatic policy)"
+
+    - name: "Mercantilism"
+      era: "Renaissance"
+      prerequisites: ["Humanism"]
+      inspiration: "Build 4 markets and 4 harbors/commercial hubs"
+      unlocks:
+        - "Merchant Republic (government tier 2)"
+        - "Triangular Trade (economic policy)"
+
+    - name: "The Enlightenment"
+      era: "Renaissance"
+      prerequisites: ["Humanism", "Diplomatic Service"]
+      inspiration: "Build 3 universities"
+      unlocks:
+        - "Rationalism (economic policy)"
+        - "Free Market (economic policy)"
+
+    - name: "Colonial Empire"
+      era: "Renaissance"
+      prerequisites: ["Mercantilism", "The Enlightenment"]
+      inspiration: "Build a city on a foreign continent"
+      unlocks:
+        - "Navigation (economic policy)"
+        - "Letters of Marque (military policy)"
+
+  industrial:
+    - name: "Civil Engineering"
+      era: "Industrial"
+      prerequisites: ["The Enlightenment"]
+      inspiration: "Build 7 specialty districts"
+      unlocks:
+        - "Skyscrapers (economic policy)"
+        - "Raj (economic policy)"
+
+    - name: "Nationalism"
+      era: "Industrial"
+      prerequisites: ["The Enlightenment", "Colonial Empire"]
+      inspiration: "Build 3 museums"
+      unlocks:
+        - "Levée en Masse (military policy)"
+        - "Grande Armée (military policy)"
+        - "Wars of Liberation"
+
+    - name: "Opera and Ballet"
+      era: "Industrial"
+      prerequisites: ["The Enlightenment"]
+      inspiration: "Build 2 art museums and 2 archaeological museums"
+      unlocks:
+        - "Fine Arts (great person policy)"
+        - "Grand Opera (economic policy)"
+
+    - name: "Natural History"
+      era: "Industrial"
+      prerequisites: ["Colonial Empire"]
+      inspiration: "Build 2 archaeological museums"
+      unlocks:
+        - "Economic Union (diplomatic policy)"
+
+    - name: "Urbanization"
+      era: "Industrial"
+      prerequisites: ["Civil Engineering", "Nationalism"]
+      inspiration: "Build 2 industrial zones"
+      unlocks:
+        - "Neighborhood (district)"
+        - "Medina Quarter (economic policy)"
+
+    - name: "Scorched Earth"
+      era: "Industrial"
+      prerequisites: ["Nationalism"]
+      inspiration: "Build 2 military engineers"
+      unlocks:
+        - "Total War (military policy)"
+
+    - name: "Ideology"
+      era: "Industrial"
+      prerequisites: ["Urbanization", "Scorched Earth"]
+      inspiration: "Build 3 factories"
+      unlocks:
+        - "Communism (government)"
+        - "Democracy (government)"
+        - "Fascism (government)"
+
+  modern:
+    - name: "Conservation"
+      era: "Modern"
+      prerequisites: ["Natural History", "Urbanization"]
+      inspiration: "Build a seaside resort"
+      unlocks:
+        - "National Parks"
+        - "Eiffel Tower (wonder)"
+
+    - name: "Mass Media"
+      era: "Modern"
+      prerequisites: ["Urbanization"]
+      inspiration: "Build 3 broadcast centers"
+      unlocks:
+        - "Propaganda (military policy)"
+        - "Sports Media (economic policy)"
+
+    - name: "Mobilization"
+      era: "Modern"
+      prerequisites: ["Ideology"]
+      inspiration: "Have 3 corps"
+      unlocks:
+        - "Lightning Warfare (military policy)"
+        - "Military First (military policy)"
+
+    - name: "Capitalism"
+      era: "Modern"
+      prerequisites: ["Ideology", "Mass Media"]
+      inspiration: "Build 3 stock exchanges"
+      unlocks:
+        - "Arsenal of Democracy (military policy)"
+        - "Five-Year Plan (economic policy)"
+
+    - name: "Nuclear Program"
+      era: "Modern"
+      prerequisites: ["Ideology"]
+      inspiration: "Build 3 power plants"
+      unlocks:
+        - "Manhattan Project"
+        - "Nuclear Espionage (diplomatic policy)"
+
+    - name: "Suffrage"
+      era: "Modern"
+      prerequisites: ["Conservation", "Mobilization"]
+      inspiration: "Build 6 neighborhoods"
+      unlocks:
+        - "New Deal (economic policy)"
+
+    - name: "Totalitarianism"
+      era: "Modern"
+      prerequisites: ["Mobilization", "Nuclear Program"]
+      inspiration: "Build 3 military academies"
+      unlocks:
+        - "Police State (military policy)"
+
+  atomic:
+    - name: "Professional Sports"
+      era: "Atomic"
+      prerequisites: ["Capitalism", "Suffrage"]
+      inspiration: "Build a stadium"
+      unlocks:
+        - "Sports Media (economic policy)"
+
+    - name: "Rapid Deployment"
+      era: "Atomic"
+      prerequisites: ["Nuclear Program", "Totalitarianism"]
+      inspiration: "Build 3 airstrips"
+      unlocks:
+        - "Integrated Space Cell (military policy)"
+
+    - name: "Space Race"
+      era: "Atomic"
+      prerequisites: ["Professional Sports", "Rapid Deployment"]
+      inspiration: "Complete moon landing project"
+      unlocks:
+        - "International Space Station"
+        - "Science victory projects"
+
+    - name: "Cold War"
+      era: "Atomic"
+      prerequisites: ["Rapid Deployment"]
+      inspiration: "Build 3 research labs"
+      unlocks:
+        - "Containment (diplomatic policy)"
+        - "Nuclear Espionage (diplomatic policy)"
+
+    - name: "Cultural Heritage"
+      era: "Atomic"
+      prerequisites: ["Professional Sports"]
+      inspiration: "Have 20 great works"
+      unlocks:
+        - "Heritage Tourism (economic policy)"
+
+    - name: "Decolonization"
+      era: "Atomic"
+      prerequisites: ["Cold War", "Cultural Heritage"]
+      inspiration: "Have 6 research agreements"
+      unlocks:
+        - "Non-Aligned Movement (diplomatic policy)"
+
+  information:
+    - name: "Globalization"
+      era: "Information"
+      prerequisites: ["Space Race", "Decolonization"]
+      inspiration: "Have trade routes with 8 different civilizations"
+      unlocks:
+        - "Collective Activism (diplomatic policy)"
+        - "E-Commerce (economic policy)"
+
+    - name: "Social Media"
+      era: "Information"
+      prerequisites: ["Space Race"]
+      inspiration: "Complete 3 atomic era projects"
+      unlocks:
+        - "Online Communities (diplomatic policy)"
+
+    - name: "Near Future Governance"
+      era: "Information"
+      prerequisites: ["Globalization", "Social Media"]
+      inspiration: "Build 4 research labs"
+      unlocks:
+        - "Digital Democracy (government)"
+        - "Synthetic Technocracy (government)"
+        - "Corporate Libertarianism (government)"
+
+    - name: "Venture Politics"
+      era: "Information"
+      prerequisites: ["Near Future Governance"]
+      inspiration: "Build spaceport with 3 projects"
+      unlocks:
+        - "Market Economy (economic policy)"
+
+    - name: "Distributed Sovereignty"
+      era: "Information"
+      prerequisites: ["Near Future Governance"]
+      inspiration: "Have alliances with 8 civilizations"
+      unlocks:
+        - "Cryptography (diplomatic policy)"
+
+    - name: "Optimization Imperative"
+      era: "Information"
+      prerequisites: ["Venture Politics", "Distributed Sovereignty"]
+      inspiration: "Have 15 cities with 15+ population"
+      unlocks:
+        - "Algorithmic Governance (economic policy)"
+
+  future:
+    - name: "Future Civic"
+      era: "Future"
+      prerequisites: ["Optimization Imperative"]
+      inspiration: "Complete 3 information era civics"
+      unlocks:
+        - "Score bonus"
+        - "Repeatable for additional score"
+
+    - name: "Global Warming Mitigation"
+      era: "Future"
+      prerequisites: ["Optimization Imperative"]
+      inspiration: "Experience 5 climate disasters"
+      unlocks:
+        - "Climate Accords (diplomatic policy)"
+
+    - name: "Exodus Imperative"
+      era: "Future"
+      prerequisites: ["Global Warming Mitigation"]
+      inspiration: "Build 3 seasteads"
+      unlocks:
+        - "Martian Terraforming (project)"
+        - "Cultural victory projects"

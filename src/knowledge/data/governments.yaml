@@ -1,0 +1,193 @@
+# Civilization VI Governments
+# All government types with policy slots and bonuses
+
+governments:
+  # Tier 1 Governments (Ancient/Classical)
+  - name: "Chiefdom"
+    era: "Ancient"
+    policy_slots:
+      military: 1
+      economic: 1
+      diplomatic: 0
+      wildcard: 0
+    inherent_bonus: "+1 Production in the Capital"
+    legacy_bonus: "+1 Production per turn towards Government Plaza buildings"
+
+  - name: "Oligarchy"  
+    era: "Ancient"
+    policy_slots:
+      military: 1
+      economic: 1
+      diplomatic: 0
+      wildcard: 0
+    inherent_bonus: "+4 Combat Strength for land melee, ranged, and anti-cavalry units"
+    legacy_bonus: "+1 Production per turn towards walls and encampment buildings"
+
+  - name: "Autocracy"
+    era: "Ancient"
+    policy_slots:
+      military: 1
+      economic: 1
+      diplomatic: 0
+      wildcard: 0
+    inherent_bonus: "+1 to all yields in the Capital"
+    legacy_bonus: "+1 Production per turn towards wonders"
+
+  # Tier 2 Governments (Classical/Medieval)
+  - name: "Classical Republic"
+    era: "Classical"
+    policy_slots:
+      military: 1
+      economic: 2
+      diplomatic: 0
+      wildcard: 1
+    inherent_bonus: "+1 Trade Route capacity. +2 Great People points per turn"
+    legacy_bonus: "+1 Production per turn towards Campus and Theater Square buildings"
+
+  - name: "Merchant Republic"
+    era: "Classical"
+    policy_slots:
+      military: 1
+      economic: 2
+      diplomatic: 0
+      wildcard: 1
+    inherent_bonus: "+2 Trade Route capacity. +15% Gold in all cities with a Harbor or Commercial Hub"
+    legacy_bonus: "+1 Production per turn towards Harbor and Commercial Hub buildings"
+
+  - name: "Monarchy"
+    era: "Medieval" 
+    policy_slots:
+      military: 1
+      economic: 1
+      diplomatic: 1
+      wildcard: 1
+    inherent_bonus: "+1 Housing in all cities. +50% influence points towards earning Great People"
+    legacy_bonus: "+1 Production per turn towards all specialty district buildings"
+
+  - name: "Theocracy"
+    era: "Medieval"
+    policy_slots:
+      military: 2
+      economic: 1
+      diplomatic: 0
+      wildcard: 1
+    inherent_bonus: "Faith purchases for land combat units. +15% Faith in all cities with a Holy Site"
+    legacy_bonus: "+1 Production per turn towards Holy Site buildings"
+
+  # Tier 3 Governments (Modern/Atomic)
+  - name: "Democracy"
+    era: "Modern"
+    policy_slots:
+      military: 1
+      economic: 3
+      diplomatic: 2
+      wildcard: 2
+    inherent_bonus: "+1 Trade Route capacity. +1 Housing per specialty district. +15% Great People generation"
+    legacy_bonus: "+4 Production per turn towards all building types"
+
+  - name: "Communism"
+    era: "Modern"
+    policy_slots:
+      military: 3
+      economic: 3
+      diplomatic: 1
+      wildcard: 1
+    inherent_bonus: "+1 Production in all cities. +5 Production in cities with at least 10 population"
+    legacy_bonus: "+4 Production per turn towards all building types"
+
+  - name: "Fascism"
+    era: "Modern"
+    policy_slots:
+      military: 4
+      economic: 2
+      diplomatic: 1
+      wildcard: 1
+    inherent_bonus: "+5 Combat Strength for all units. +2 Production per strategic resource"
+    legacy_bonus: "+4 Production per turn towards all building types"
+
+  # Tier 4 Governments (Information Era)
+  - name: "Digital Democracy"
+    era: "Information"
+    policy_slots:
+      military: 2
+      economic: 3
+      diplomatic: 3
+      wildcard: 3
+    inherent_bonus: "+2 Trade Route capacity. +1 Housing per specialty district. +3 Loyalty per turn. +20% Great People generation"
+    legacy_bonus: "+6 Production per turn towards all building types"
+
+  - name: "Synthetic Technocracy"
+    era: "Information"
+    policy_slots:
+      military: 3
+      economic: 4
+      diplomatic: 2
+      wildcard: 2
+    inherent_bonus: "+2 Production and +2 Science in all cities. +1 Production per specialty district. +10% Science generation"
+    legacy_bonus: "+6 Production per turn towards all building types"
+
+  - name: "Corporate Libertarianism"
+    era: "Information"  
+    policy_slots:
+      military: 2
+      economic: 5
+      diplomatic: 2
+      wildcard: 2
+    inherent_bonus: "+3 Trade Route capacity. +1 Economic policy slot. +15% Gold generation in all cities"
+    legacy_bonus: "+6 Production per turn towards all building types"
+
+government_mechanics:
+  anarchy_turns: 
+    - "Changing government incurs anarchy"
+    - "Tier 1 to Tier 1: 1 turn of anarchy"
+    - "Tier 1 to Tier 2: 2 turns of anarchy" 
+    - "Tier 2 to Tier 2: 1 turn of anarchy"
+    - "Tier 2 to Tier 3: 3 turns of anarchy"
+    - "Tier 3 to Tier 3: 2 turns of anarchy"
+    - "Tier 3 to Tier 4: 4 turns of anarchy"
+    - "Tier 4 to Tier 4: 3 turns of anarchy"
+
+  government_plaza_bonuses:
+    - "Government Plaza adjacency bonus: +1 to adjacent district yields"
+    - "Government Plaza buildings unlock with different governments"
+    - "Ancestral Hall: +1 Amenity, +2 Housing, +50% Settler production"
+    - "Audience Chamber: +4 Culture, +1 Great Artist/Musician/Writer points"
+    - "Warlord's Throne: +4 Production, +1 Great General/Admiral points"
+    - "Foreign Ministry (Tier 2): +4 Culture, +1 Diplomatic Favor per turn"
+    - "Intelligence Agency (Tier 2): +4 Production, +1 Spy capacity" 
+    - "Grand Master's Chapel (Tier 2): +4 Faith, Faith purchases for military units"
+
+  legacy_bonuses:
+    - "Legacy bonuses are permanent and stack"
+    - "Each government type you've used provides ongoing benefits"
+    - "Ancient governments provide +1 Production/turn to specific buildings"
+    - "Classical/Medieval provide +1 Production/turn to broader categories"
+    - "Modern+ provide +4-6 Production/turn to all buildings"
+
+  policy_cards:
+    - "Policy cards provide various bonuses and are slotted into government"
+    - "Military policies: Combat bonuses, unit production bonuses"
+    - "Economic policies: Yield bonuses, building bonuses, trade bonuses"
+    - "Diplomatic policies: City-state bonuses, diplomatic favor, espionage"
+    - "Wildcard policies: Can be any type, flexible usage"
+
+strategic_considerations:
+  early_game:
+    - "Oligarchy for early military aggression (+4 Combat Strength)"
+    - "Classical Republic for balanced growth (Great People, Trade Routes)"
+    - "Autocracy for wonder building (+1 all yields in Capital)"
+
+  mid_game:
+    - "Monarchy for housing and Great People generation"  
+    - "Merchant Republic for gold-focused strategies"
+    - "Theocracy for religious victory or faith economy"
+
+  late_game:
+    - "Democracy for tall, peaceful gameplay (Great People, Trade Routes)"
+    - "Communism for wide, production-focused empires"
+    - "Fascism for military conquest (+5 Combat Strength, strategic resources)"
+
+  future_era:
+    - "Digital Democracy for diplomatic victory (Diplomatic policies)"
+    - "Synthetic Technocracy for science victory (Science bonuses)" 
+    - "Corporate Libertarianism for economic domination (Trade Routes, Gold)"

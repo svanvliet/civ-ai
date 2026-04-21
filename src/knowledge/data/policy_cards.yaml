@@ -1,0 +1,279 @@
+# Civilization VI Policy Cards
+# Organized by type with effects and era requirements
+
+policy_cards:
+  military:
+    - name: "Agoge"
+      type: "Military"
+      effect: "+50% Production towards Melee and Ranged units"
+      era: "Ancient"
+
+    - name: "Discipline"
+      type: "Military"
+      effect: "+5 Combat Strength when adjacent to another military unit"
+      era: "Ancient"
+
+    - name: "Conscription"
+      type: "Military"
+      effect: "Units cost no Gold maintenance"
+      era: "Classical"
+
+    - name: "Bastions"
+      type: "Military"
+      effect: "+6 Combat Strength when defending in or adjacent to your territory"
+      era: "Classical"
+
+    - name: "Limes"
+      type: "Military"
+      effect: "+100% Production towards Ancient and Classical era walls, forts provide Culture"
+      era: "Classical"
+
+    - name: "Professional Army"
+      type: "Military"
+      effect: "+100% Production towards Military Engineers, +1 Gold per Military Engineer"
+      era: "Medieval"
+
+    - name: "Feudal Contract"
+      type: "Military"
+      effect: "+50% Production towards Knights and their unique replacements"
+      era: "Medieval"
+
+    - name: "Grande Armée"
+      type: "Military"
+      effect: "+1 Great General point from each Armory and Military Academy"
+      era: "Industrial"
+
+    - name: "Military First"
+      type: "Military"
+      effect: "+50% Production and +100% Gold towards all military units"
+      era: "Modern"
+
+    - name: "Lightning Warfare"
+      type: "Military"
+      effect: "+3 Combat Strength and +1 Movement for Heavy and Light Cavalry units"
+      era: "Modern"
+
+    - name: "Total War"
+      type: "Military"
+      effect: "+15% Production, all Military Engineers are 75% cheaper"
+      era: "Industrial"
+
+  economic:
+    - name: "God King"
+      type: "Economic"
+      effect: "+1 Faith and +1 Gold in the Capital"
+      era: "Ancient"
+
+    - name: "Urban Planning"
+      type: "Economic"
+      effect: "+1 Production in all cities, +100% Production towards Settlers"
+      era: "Ancient"
+
+    - name: "Ilkum"
+      type: "Economic"
+      effect: "+100% Production towards Builders, +2 Housing from Mines"
+      era: "Ancient"
+
+    - name: "Colonization"
+      type: "Economic"
+      effect: "+50% Production towards Settlers, new cities start with a Builder"
+      era: "Ancient"
+
+    - name: "Corvée"
+      type: "Economic"  
+      effect: "+15% Production towards Ancient and Classical wonders"
+      era: "Ancient"
+
+    - name: "Land Survey"
+      type: "Economic"
+      effect: "+2 Housing from Farms"
+      era: "Ancient"
+
+    - name: "Caravansary"
+      type: "Economic"
+      effect: "+2 Gold from all Trade Routes"
+      era: "Ancient"
+
+    - name: "Manorialism"
+      type: "Economic"
+      effect: "+1 Food, +1 Production, +1 Gold from Mills"
+      era: "Medieval"
+
+    - name: "Guilds"
+      type: "Economic"
+      effect: "+1 Production and +1 Gold from every strategic resource"
+      era: "Medieval"
+
+    - name: "Craftsmen"
+      type: "Economic"
+      effect: "+100% adjacency bonuses from Industrial Zones"
+      era: "Medieval"
+
+    - name: "Trade Confederation"
+      type: "Economic"
+      effect: "+2 Production and +2 Gold from Markets and Banks"
+      era: "Medieval"
+
+    - name: "Mercantilism"
+      type: "Economic"
+      effect: "+100% adjacency bonuses from Commercial Hubs and Harbors"
+      era: "Renaissance"
+
+    - name: "Free Market"
+      type: "Economic"
+      effect: "+1 Gold from every specialty district"
+      era: "Renaissance"
+
+    - name: "Triangular Trade"
+      type: "Economic"
+      effect: "+4 Gold and +1 Faith from Trade Routes between multiple continents"
+      era: "Renaissance"
+
+    - name: "Five-Year Plan"
+      type: "Economic"
+      effect: "+100% adjacency bonuses from Campuses and Industrial Zones"
+      era: "Modern"
+
+    - name: "New Deal"
+      type: "Economic"
+      effect: "+2 Food, +2 Production, +2 Gold from all Neighborhoods, Entertainment Complexes, and Water Parks"
+      era: "Modern"
+
+    - name: "Collectivization"
+      type: "Economic"
+      effect: "+1 Food from all Farm tiles, +15% Production towards Campus and Industrial Zone buildings"
+      era: "Modern"
+
+  diplomatic:
+    - name: "Charismatic Leader"
+      type: "Diplomatic"
+      effect: "+2 Influence per turn with all City-States"
+      era: "Ancient"
+
+    - name: "Diplomatic League"
+      type: "Diplomatic"
+      effect: "+1 Influence per turn per Trade Route to a City-State"
+      era: "Renaissance"
+
+    - name: "Containment"
+      type: "Diplomatic"
+      effect: "+1 Influence per turn with City-States of a type you are the Suzerain of"
+      era: "Renaissance"
+
+    - name: "Collective Activism"
+      type: "Diplomatic"  
+      effect: "+2 Diplomatic Favor per turn from each alliance"
+      era: "Information"
+
+    - name: "Arsenal of Democracy"
+      type: "Diplomatic"
+      effect: "+2 Production towards units for each Alliance"
+      era: "Modern"
+
+    - name: "Wisselbanken"
+      type: "Diplomatic"
+      effect: "+1 Trade Route capacity, Trade Routes to or from Foreign cities provide +1 Gold to both cities"
+      era: "Medieval"
+
+  wildcard:
+    - name: "Inspiration"
+      type: "Wildcard"
+      effect: "+2 Great Scientist points per turn"
+      era: "Ancient"
+
+    - name: "Revelation"
+      type: "Wildcard"
+      effect: "+2 Great Prophet points per turn"
+      era: "Ancient"
+
+    - name: "Natural Philosophy"
+      type: "Wildcard"
+      effect: "+100% Great Scientist points from Campus buildings"
+      era: "Classical"
+
+    - name: "Strategos"
+      type: "Wildcard"
+      effect: "+100% Great General points from Encampment buildings"
+      era: "Classical"
+
+    - name: "Invention"
+      type: "Wildcard"
+      effect: "+4 Great Scientist points per turn"
+      era: "Medieval"
+
+    - name: "Free Inquiry"
+      type: "Wildcard"
+      effect: "+100% Great Scientist points from Campus buildings"
+      era: "Renaissance"
+
+    - name: "Reformed Church"
+      type: "Wildcard"
+      effect: "+100% Great Prophet points from Holy Site buildings"
+      era: "Renaissance"
+
+    - name: "Simultaneum"
+      type: "Wildcard"
+      effect: "Allows the purchasing of Apostles, Missionaries, and Inquisitors with Gold"
+      era: "Classical"
+
+    - name: "Nobel Prize"
+      type: "Wildcard"
+      effect: "+4 Great Scientist, Engineer, Merchant, Artist, Writer, and Musician points per turn"
+      era: "Atomic"
+
+    - name: "Fine Arts"
+      type: "Wildcard"
+      effect: "+100% Great Artist, Great Writer, and Great Musician points from Theater Square buildings"
+      era: "Industrial"
+
+    - name: "Raj"
+      type: "Wildcard"
+      effect: "+2 Gold, +1 Amenity from each City-State you are the Suzerain of"
+      era: "Industrial"
+
+era_requirements:
+  ancient:
+    - "Available from start of game"
+    - "Basic economic and military bonuses"
+    - "Simple effects for early game needs"
+
+  classical:
+    - "Requires Classical era civics/technologies"
+    - "More specialized bonuses"
+    - "Introduction of adjacency bonuses"
+
+  medieval:
+    - "Medieval and Renaissance era unlocks"
+    - "Complex adjacency and building bonuses"
+    - "Trade route and resource bonuses"
+
+  industrial_modern:
+    - "Advanced era requirements"
+    - "Percentage bonuses to yields"
+    - "Synergy with late-game mechanics"
+
+  information_future:
+    - "Late game policy cards"
+    - "Diplomatic and science victory support"
+    - "Maximum yield optimization"
+
+slot_strategy:
+  early_game:
+    - "Focus on production bonuses (Agoge, Urban Planning)"
+    - "Builder/Settler production (Ilkum, Colonization)"
+    - "Basic combat bonuses (Discipline)"
+
+  expansion:
+    - "Housing bonuses (Land Survey, Ilkum)"
+    - "Trade route bonuses (Caravansary)"
+    - "City development (Urban Planning)"
+
+  mid_game:
+    - "Adjacency bonuses (Craftsmen, Mercantilism)"
+    - "Great Person generation (inspiration cards)"
+    - "Economic optimization (Guilds, Trade Confederation)"
+
+  late_game:
+    - "Victory condition support (specific great people)"
+    - "Maximum adjacency bonuses"
+    - "Diplomatic favor generation"

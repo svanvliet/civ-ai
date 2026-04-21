@@ -1,0 +1,184 @@
+# Civilization VI Strategy Guides
+# General strategies for different phases and aspects of the game
+
+early_game:
+  turns_1_50_priorities:
+    - "Scout and explore to find good city locations and meet city-states"
+    - "Build initial infrastructure: Slinger for protection, Builder for improvements"
+    - "Research Animal Husbandry and Mining to reveal strategic resources"
+    - "Found pantheon as soon as possible for early bonuses"
+    - "Establish first trade routes for gold and growth bonuses"
+    - "Build second city by turn 25-35 for early expansion"
+    - "Clear barbarian camps for rewards and safety"
+    - "Meet other civilizations and establish diplomatic contact"
+
+  opening_build_orders:
+    - "Scout/Slinger → Builder → Settler → Granary/Monument"
+    - "Alternative: Scout → Slinger → Slinger → Builder (if barbarians heavy)"
+    - "Prioritize Builders if good tiles to improve nearby"
+    - "Build Warriors only if facing immediate military threats"
+
+  early_technologies:
+    - "Animal Husbandry (reveals Horses, improves livestock)"
+    - "Mining (reveals strategic resources, allows mines)" 
+    - "Pottery (granaries for food, allows second cities)"
+    - "Archery (if barbarians or military pressure)"
+    - "Bronze Working (reveals Iron, allows forest clearing)"
+
+  early_civics:
+    - "Code of Laws (government and policy cards)"
+    - "Craftsmanship (essential policy cards)"
+    - "Early Empire (settler bonuses)"
+    - "Political Philosophy (better governments)"
+
+mid_game:
+  turns_50_150_focus:
+    - "Establish 4-6 cities with good district placement planned"
+    - "Build core infrastructure: Campus, Commercial Hub/Harbor in each city"
+    - "Research key military technologies to stay competitive"
+    - "Establish and maintain multiple trade routes"
+    - "Begin specializing cities for different purposes"
+    - "Build encampments for military unit production and city defense"
+    - "Develop relationships with city-states for bonuses"
+
+  district_priorities:
+    - "Government Plaza first for adjacency bonuses"
+    - "Campus in every city for science"
+    - "Commercial Hub or Harbor for gold and trade routes"
+    - "Holy Site if going religious or need faith"
+    - "Theater Square for culture victory or tourism"
+    - "Industrial Zone in production-focused cities"
+    - "Encampment in vulnerable border cities"
+
+  military_considerations:
+    - "Maintain small but modern military for defense"
+    - "Keep 2-3 archers/crossbowmen for barbarian clearing"
+    - "Build walls in border cities facing aggressive neighbors"
+    - "Research military technologies to avoid falling behind"
+    - "Consider forming alliances for mutual defense"
+
+late_game:
+  turns_150_plus_priorities:
+    - "Focus entirely on chosen victory condition"
+    - "Build victory-specific infrastructure (Spaceports, wonders, etc.)"
+    - "Actively prevent rivals from achieving their victories"
+    - "Maximize specialist slots and great person generation"
+    - "Use spies for information and sabotage"
+    - "Complete National Parks and seaside resorts for tourism"
+
+  victory_specialization:
+    - "Science: Research Labs, space projects, protect spaceports"
+    - "Culture: Museums, great works, tourism infrastructure" 
+    - "Religious: Mass religious unit production, conversion campaigns"
+    - "Domination: Modern military, strategic resource control"
+    - "Diplomatic: City-state relationships, diplomatic favor generation"
+
+settling:
+  city_location_priorities:
+    - "Fresh water access (river, lake, oasis) for housing"
+    - "High food yields for population growth"
+    - "Hills for production and defensive positioning"
+    - "Strategic resources within working range"
+    - "Luxury resources for amenities and trading"
+    - "Coastal access for harbors and naval units"
+    - "Good district placement potential"
+
+  terrain_evaluation:
+    - "Rivers: +1 Housing, +2 adjacency for Commercial Hubs"
+    - "Hills: +1 Production, good for Campus/Holy Site adjacency"
+    - "Coast: Allows Harbor, naval unit production"
+    - "Mountains: Major adjacency for Campus/Holy Site"
+    - "Natural Wonders: Tourism, unique bonuses, faith adjacency"
+    - "Floodplains: High food but flood risk"
+
+  settling_patterns:
+    - "3-6 tiles between cities for minimal overlap"
+    - "Consider district adjacencies when placing cities"
+    - "Settle forward toward competitors to claim territory"
+    - "Island/coastal expansion for naval civilizations"
+    - "Resource denial settling to prevent rival access"
+
+combat_basics:
+  terrain_combat_modifiers:
+    - "Hills: +3 Combat Strength for defender"
+    - "Forest/Rainforest: +3 Combat Strength for defender"  
+    - "River crossing: -5 Combat Strength for attacker"
+    - "Amphibious attack: -10 Combat Strength for attacker"
+    - "Marsh: -2 Combat Strength for attacker"
+
+  tactical_principles:
+    - "Flanking: +2 Combat Strength per adjacent friendly unit"
+    - "Support bonus: +2 Combat Strength from adjacent same-type units"
+    - "Use terrain for defensive bonuses"
+    - "Combine melee and ranged units for effectiveness"
+    - "Pillage enemy improvements for healing and resources"
+    - "Zone of Control prevents movement past enemy units"
+
+  unit_combinations:
+    - "Archer + Warrior: Early game standard combination"
+    - "Crossbowman + Man-at-Arms: Medieval era effective combo"
+    - "Artillery + Infantry: Industrial era siege warfare"
+    - "Air + Ground: Modern combined arms approach"
+
+economy:
+  gold_management:
+    - "Early game: Save gold for unit upgrades and emergency purchases"
+    - "Mid game: Invest in builders, traders, key buildings"
+    - "Late game: Purchase Great People, rush victory projects"
+    - "Maintain positive income to avoid bankruptcy penalties"
+
+  trade_route_strategy:
+    - "Internal routes: +1 Food/Production to destination city"
+    - "External routes: +3 Gold plus bonus yields"
+    - "Target cities with many different resources"
+    - "Consider trade route protection with military units"
+    - "Use traders to create roads between cities"
+
+  yield_optimization:
+    - "Population growth = more specialists and districts"
+    - "Balance food, production, and specialized yields"
+    - "Use policy cards to boost specific yield types"
+    - "Great People provide significant yield bonuses"
+    - "City specialization more effective than generalization"
+
+district_planning:
+  adjacency_optimization:
+    - "Plan city layouts before building districts"
+    - "Campus: Place near Mountains, Natural Wonders, or Geothermal Fissures"
+    - "Holy Site: Place near Mountains, Natural Wonders, or Desert"
+    - "Commercial Hub: Place near Rivers and Harbors"
+    - "Industrial Zone: Place near Mines, Quarries, and strategic resources"
+    - "Theater Square: Place near Wonders"
+
+  district_timing:
+    - "Government Plaza first for adjacency bonus to all other districts"
+    - "Campus early for science advantage"
+    - "Commercial Hub/Harbor for economy and trade routes"
+    - "Industrial Zone after securing basic infrastructure"
+    - "Victory-specific districts (Theater Square, Holy Site) based on strategy"
+
+  city_specialization:
+    - "Science cities: Campus, Library, University, Research Lab"
+    - "Production cities: Industrial Zone, multiple mines/quarries"
+    - "Gold cities: Commercial Hub, Harbor, trade route focus"
+    - "Culture cities: Theater Square, wonders, great work slots"
+    - "Military cities: Encampment, strategic resource access"
+
+difficulty_scaling:
+  prince_and_below:
+    - "AI has no bonuses, focus on learning game mechanics"
+    - "Expansion and basic infrastructure prioritization"
+    - "Experiment with different victory types and strategies"
+
+  king_emperor:
+    - "AI gets modest bonuses, need efficient play"
+    - "Faster expansion and development required"
+    - "Military preparedness more important"
+    - "District and improvement planning becomes crucial"
+
+  immortal_deity:
+    - "AI has significant bonuses, must play optimally"
+    - "Very early game expansion critical"
+    - "Careful military positioning and timing"
+    - "Exploitation of AI weaknesses necessary"
+    - "Late game victory sprints against technologically superior AI"

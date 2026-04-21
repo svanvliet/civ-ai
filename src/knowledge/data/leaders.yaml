@@ -1,0 +1,741 @@
+# Civilization VI Leaders and Civilizations Knowledge Base
+# Includes base game, Gathering Storm, and New Frontier Pass content
+
+leaders:
+  - name: "Trajan"
+    civilization: "Rome"
+    leader_ability:
+      name: "Trajan's Column"
+      description: "All cities start with a free Monument and have +1 Amenity from entertainment. Trade Routes generate +1 Gold for Rome and +2 Gold if destination is a foreign city."
+    civ_ability:
+      name: "All Roads Lead to Rome"
+      description: "Trade Routes generate +1 Gold per trading post they pass through. Rome receives a free Trading Post in the destination city when a Trade Route is first established. All cities start with a road to the Capital."
+    unique_unit:
+      name: "Legion"
+      replaces: "Swordsman"
+      description: "Can build forts and roads. +5 Combat Strength vs anti-cavalry units. Automatically builds Roman Fort when fortifying until healed."
+    unique_infrastructure:
+      name: "Bath"
+      replaces: "Aqueduct"
+      description: "Provides +2 Housing and +1 Amenity (instead of just +2 Housing from regular Aqueduct)."
+    play_style: "Strong early expansion, excellent infrastructure and road networks, powerful early military with Legion. Focus on trade routes and territorial expansion."
+
+  - name: "Cleopatra"
+    civilization: "Egypt"
+    leader_ability:
+      name: "Mediterranean's Bride"
+      description: "Trade Routes to other civilizations provide +4 Gold. Other civilizations' Trade Routes to Egypt provide +2 Gold to Egypt and +4 Gold for the other civilization."
+    civ_ability:
+      name: "Iteru"
+      description: "Wonders, Districts and improvements receive +1 additional yield of their type when placed next to a River. Floodplains do not block placement of Districts and Wonders."
+    unique_unit:
+      name: "Maryannu Chariot Archer"
+      replaces: "Heavy Chariot"
+      description: "Movement is not reduced for moving from Flat to Hill terrain. +1 Movement if it starts the turn on open terrain."
+    unique_infrastructure:
+      name: "Sphinx"
+      replaces: "None (unique improvement)"
+      description: "+1 Faith, +1 Culture. +1 Faith for each adjacent Wonder. Can only be built on Floodplains or Desert. Must be built adjacent to a Wonder."
+    play_style: "River-focused empire, wonder-building powerhouse, strong trade economy. Build along rivers and pursue wonder construction aggressively."
+
+  - name: "Gandhi"
+    civilization: "India"
+    leader_ability:
+      name: "Satyagraha"
+      description: "+5 Faith for each civilization (including Gandhi) that has founded a Religion and is not at war. -10 Happiness in cities following Gandhi's Religion in civilizations at war with Gandhi."
+    civ_ability:
+      name: "Dharma"
+      description: "Followers of Gandhi's founded Religion receive +1 Happiness. +2 Spread Religion charges for Missionaries. Gandhi receives the ability to build Vihara."
+    unique_unit:
+      name: "Varu"
+      replaces: "Elephant"
+      description: "+1 Movement. Reduces adjacent enemy unit Combat Strength by 5."
+    unique_infrastructure:
+      name: "Stepwell"
+      replaces: "None (unique improvement)"
+      description: "+1 Food, +1 Housing. +1 Faith if adjacent to a Holy Site district. +1 Food if adjacent to a Farm."
+    play_style: "Peaceful religious gameplay, focus on founding a religion early and spreading it widely. Strong infrastructure with Stepwells."
+
+  - name: "Victoria"
+    civilization: "England"
+    leader_ability:
+      name: "Pax Britannica"
+      description: "Each city founded or conquered on a continent other than your home continent grants a free melee unit and a free naval unit. +100% Production towards military engineers."
+    civ_ability:
+      name: "Workshop of the World"
+      description: "Iron and Coal accumulate +2 per turn. +100% Production towards Military Engineers. Harbor buildings generate +10 Strategic Resource stockpiles. +20% Production towards Industrial Zone buildings. Harbor receives Major Adjacency (+2) from Commercial Hub."
+    unique_unit:
+      name: "Redcoat"
+      replaces: "Line Infantry"
+      description: "+5 Combat Strength when fighting on a continent other than where England's Capital is located. Disembarkation costs only 1 Movement point. No Combat Strength penalty for embarking and disembarking."
+    unique_infrastructure:
+      name: "Royal Navy Dockyard"
+      replaces: "Harbor"
+      description: "+1 Movement for all naval units built in this city. +2 Gold. Cannot be built on a Lake. Removes the Movement penalty for embarking and disembarking to and from this tile."
+    play_style: "Naval empire expansion across continents, industrial powerhouse with strong late-game military production."
+
+  - name: "Pedro II"
+    civilization: "Brazil"
+    leader_ability:
+      name: "Magnanimous"
+      description: "After recruiting or patronizing a Great Person, 20% of its Great Person Point cost is refunded."
+    civ_ability:
+      name: "Amazon"
+      description: "Rainforest tiles provide +1 Appeal to adjacent tiles (instead of -1). Campus, Commercial Hub, Holy Site, and Theater Square districts receive +1 Adjacency bonus from adjacent Rainforest tiles."
+    unique_unit:
+      name: "Minas Geraes"
+      replaces: "Battleship"
+      description: "+1 Combat Strength for each different Strategic Resource improved in Brazilian territory."
+    unique_infrastructure:
+      name: "Copacabana"
+      replaces: "None (unique improvement)"
+      description: "+2 Gold. +2 Culture if adjacent to Entertainment Complex district. Can only be built on Coast adjacent to Entertainment Complex."
+    play_style: "Great Person focused, preserve rainforests for adjacency bonuses, cultural and scientific development."
+
+  - name: "Hojo Tokimune"
+    civilization: "Japan"
+    leader_ability:
+      name: "Divine Wind"
+      description: "Land units receive +5 Combat Strength when fighting on Coast and Shallow Water tiles. Naval units receive +5 Combat Strength when fighting in Shallow Water tiles. +50% Production towards Encampment, Holy Site, and Theater Square districts."
+    civ_ability:
+      name: "Meiji Restoration"
+      description: "Districts receive +1 adjacency bonus for each adjacent district, instead of +0.5."
+    unique_unit:
+      name: "Samurai"
+      replaces: "Man-at-Arms"
+      description: "Does not suffer Combat Strength penalties when damaged. +10 Combat Strength when fighting units with ranged attacks."
+    unique_infrastructure:
+      name: "Electronics Factory"
+      replaces: "Factory"
+      description: "Provides the usual Factory bonuses, plus +4 Culture and affects 2 more cities (6 total)."
+    play_style: "District adjacency powerhouse, coastal defense specialist, strong cultural production in industrial era."
+
+  - name: "Peter"
+    civilization: "Russia"
+    leader_ability:
+      name: "The Grand Embassy"
+      description: "Trade Routes to more advanced civilizations grant +1 Science or +1 Culture per turn for every three technologies or civics that the other civilization is ahead. When Russia completes a trade route to a less advanced civilization, they receive a random inspiration or eureka from that civilization."
+    civ_ability:
+      name: "Mother Russia"
+      description: "Receives +1 Faith and +1 Production from Tundra tiles. Districts and improvements are not affected by Appeal. Can purchase Faith and Production buildings with Faith."
+    unique_unit:
+      name: "Cossack"
+      replaces: "Cavalry"
+      description: "+1 Movement. +5 Combat Strength when fighting in or adjacent to home territory."
+    unique_infrastructure:
+      name: "Lavra"
+      replaces: "Holy Site"
+      description: "Provides Great Prophet Points equal to the adjacency bonus of the district. When a Great Person is earned by the Lavra, gain a free Civic or Technology boost."
+    play_style: "Religious and cultural focus, tundra expansion, catching up technologically through trade routes."
+
+  - name: "Gilgamesh"
+    civilization: "Sumeria"
+    leader_ability:
+      name: "Adventures with Enkidu"
+      description: "When declaring a Joint War or War of Liberation, sharing the same combat bonuses as the friend/ally for the next 10 turns. May capture enemy cities with a joint war ally as a Liberated City instead of annexing."
+    civ_ability:
+      name: "Epic Quests"
+      description: "Tribal Villages grant two rewards instead of one. The first Barbarian Outpost cleared provides a Tribal Village reward."
+    unique_unit:
+      name: "War-Cart"
+      replaces: "Heavy Chariot"
+      description: "Does not require Horses. +1 Movement against units that have not moved this turn. No Movement penalty on rough terrain."
+    unique_infrastructure:
+      name: "Ziggurat"
+      replaces: "None (unique improvement)"
+      description: "+2 Science and +1 Culture. +1 Culture for each adjacent river. +1 Science if adjacent to a Campus district."
+    play_style: "Early military rushes with War-Carts, exploration for tribal villages, strong alliance gameplay."
+
+  - name: "Gorgo"
+    civilization: "Greece"
+    leader_ability:
+      name: "Thermopylae"
+      description: "Combat bonuses for killing units also apply to all military units within 7 tiles. +50% Production towards Spearmen, Hoplites, and their upgrades."
+    civ_ability:
+      name: "Plato's Republic"
+      description: "Gains an additional Wildcard policy slot in all governments. +5% Culture per city-state Greece is the Suzerain of."
+    unique_unit:
+      name: "Hoplite"
+      replaces: "Spearman"
+      description: "+10 Combat Strength when adjacent to another Hoplite."
+    unique_infrastructure:
+      name: "Acropolis"
+      replaces: "Theater Square"
+      description: "+1 Culture. Must be built on a Hill. +1 Culture for each adjacent Wonder and district. +1 Culture for each adjacent City Center. Great Works of Art stored here provide +2 Culture (instead of +3)."
+    play_style: "Military-focused culture game, city-state alliances, hill-based empire with strong early military."
+
+  - name: "Pericles"
+    civilization: "Greece"
+    leader_ability:
+      name: "Surrounded by Glory"
+      description: "+5% Culture towards Civic boosts. Acropolis districts generate +1 Great Artist point per turn. +1 Culture from each City-State that Greece is the Suzerain of."
+    civ_ability:
+      name: "Plato's Republic"
+      description: "Gains an additional Wildcard policy slot in all governments. +5% Culture per city-state Greece is the Suzerain of."
+    unique_unit:
+      name: "Hoplite"
+      replaces: "Spearman"
+      description: "+10 Combat Strength when adjacent to another Hoplite."
+    unique_infrastructure:
+      name: "Acropolis"
+      replaces: "Theater Square"
+      description: "+1 Culture. Must be built on a Hill. +1 Culture for each adjacent Wonder and district. +1 Culture for each adjacent City Center. Great Works of Art stored here provide +2 Culture (instead of +3)."
+    play_style: "Culture victory focus, city-state diplomacy, Great Artist generation, hill-based cities."
+
+  - name: "Frederick Barbarossa"
+    civilization: "Germany"
+    leader_ability:
+      name: "Holy Roman Emperor"
+      description: "+1 Military policy slot in all governments. +7 Combat Strength when fighting city-states and their units."
+    civ_ability:
+      name: "Free Imperial Cities"
+      description: "Can build one more district than the population limit normally allows. +1 Production from Hansa, Commercial Hub, and Harbor districts."
+    unique_unit:
+      name: "U-Boat"
+      replaces: "Submarine"
+      description: "+1 Sight. +10 Combat Strength when fighting on Ocean tiles. Reveals other hidden units."
+    unique_infrastructure:
+      name: "Hansa"
+      replaces: "Industrial Zone"
+      description: "+2 Production from each adjacent Commercial Hub, Aqueduct, and Dam district. +1 Production from every 2 adjacent districts."
+    play_style: "Production powerhouse with Hansa, extra districts, strong late-game naval warfare capability."
+
+  - name: "Qin Shi Huang"
+    civilization: "China"
+    leader_ability:
+      name: "The First Emperor"
+      description: "Can spend Builder charges to complete 15% of a wonder's original construction cost. Builders receive +1 build charge when used to complete a wonder."
+    civ_ability:
+      name: "Dynastic Cycle"
+      description: "Eureka and Inspiration boosts provide an additional +10% of required Science and Culture (60% total instead of 50%)."
+    unique_unit:
+      name: "Crouching Tiger"
+      replaces: "Crossbowman"
+      description: "Does not require resources. +1 Range. +5 Combat Strength when defending."
+    unique_infrastructure:
+      name: "Great Wall"
+      replaces: "None (unique improvement)"
+      description: "+2 Gold. +1 Culture after researching Castles. +1 Tourism after researching Flight. +1 Defense for military units on this tile. Must be built on a flat land tile adjacent to the border of your territory."
+    play_style: "Wonder-building specialist, strong boosts from eurekas/inspirations, defensive border empire."
+
+  - name: "Montezuma"
+    civilization: "Aztec"
+    leader_ability:
+      name: "Gifts for the Tlatoani"
+      description: "Luxury resources in Aztec territory provide +1 Amenity to 2 extra cities (6 total). Military units receive +1 Combat Strength for each different improved Luxury resource in Aztec territory."
+    civ_ability:
+      name: "Legend of the Five Suns"
+      description: "Can use Builders to complete 20% of a district's production cost."
+    unique_unit:
+      name: "Eagle Warrior"
+      replaces: "Warrior"
+      description: "Has a chance to capture defeated enemies and turn them into Builders. +1 Combat Strength for each adjacent Eagle Warrior."
+    unique_infrastructure:
+      name: "Tlachtli"
+      replaces: "Arena"
+      description: "Provides the standard Arena amenities and Great General points, plus +2 Faith and +1 Great General point."
+    play_style: "Early military expansion with Eagle Warriors, fast district construction, luxury resource management."
+
+  - name: "Tomyris"
+    civilization: "Scythia"
+    leader_ability:
+      name: "Killer of Cyrus"
+      description: "+5 Combat Strength when attacking wounded units. When a Scythian unit defeats an enemy, it heals 30 HP."
+    civ_ability:
+      name: "People of the Steppe"
+      description: "All light cavalry units and Saka Horse Archers gain +1 Movement. Each light cavalry unit or Saka Horse Archer trained or killed grants +1 Production towards the next light cavalry unit."
+    unique_unit:
+      name: "Saka Horse Archer"
+      replaces: "Horseman"
+      description: "Ranged unit with 1 Range. +1 Movement and Production bonus from People of the Steppe."
+    unique_infrastructure:
+      name: "Kurgan"
+      replaces: "None (unique improvement)"
+      description: "+1 Faith and +1 Gold. +1 Faith for each adjacent Pasture. Cannot be built next to another Kurgan."
+    play_style: "Mobile warfare with horse units, early military aggression, rapid unit production chains."
+
+  - name: "Saladin"
+    civilization: "Arabia"
+    leader_ability:
+      name: "Righteousness of the Faith"
+      description: "The last Holy City you conquered becomes your Holy City if you haven't founded a religion. +10% Science, Faith, and Culture in cities following your founded or conquered religion."
+    civ_ability:
+      name: "The Last Prophet"
+      description: "Automatically receives the last Great Prophet when the next-to-last one is claimed. +1 Science per foreign city following Arabia's religion."
+    unique_unit:
+      name: "Mamluk"
+      replaces: "Knight"
+      description: "Heals at the end of every turn, even after attacking or moving."
+    unique_infrastructure:
+      name: "Madrasa"
+      replaces: "University"
+      description: "+1 Faith in addition to University yields. +1 Science for every 4 Citizens following your religion in this city."
+    play_style: "Religious focus with guaranteed prophet, science from faith, mobile healing cavalry."
+
+  - name: "Philip II"
+    civilization: "Spain"
+    leader_ability:
+      name: "El Escorial"
+      description: "Combat units gain +4 Combat Strength when fighting units of civilizations following other religions. Inquisitors eliminate 100% of opposing religious pressure (instead of 75%)."
+    civ_ability:
+      name: "Treasure Fleet"
+      description: "May form Fleets and Armadas with Mercantilism. Trade Routes between multiple continents receive +1 Gold for domestic routes, +3 Gold for international routes. Formation attacks grant +10 Combat Strength."
+    unique_unit:
+      name: "Conquistador"
+      replaces: "Musketman"
+      description: "+10 Combat Strength when there's a religious unit adjacent to the Conquistador. Converts adjacent barbarians to your side when finishing them off."
+    unique_infrastructure:
+      name: "Mission"
+      replaces: "None (unique improvement)"
+      description: "+2 Faith. +1 Science if adjacent to a Campus district. Can only be built on a different continent than your Capital."
+    play_style: "Religious warfare, cross-continental trade routes, naval fleet formations, missionary expansion."
+
+  - name: "Catherine de Medici"
+    civilization: "France"
+    leader_ability:
+      name: "Catherine's Flying Squadron"
+      description: "+1 level of Diplomatic Visibility with every civilization you have met. Gains a free Spy with Castles. All Spies start with a free Promotion."
+    civ_ability:
+      name: "Grand Tour"
+      description: "+20% Production towards Medieval, Renaissance, and Industrial Wonders. Double Tourism from all Wonders."
+    unique_unit:
+      name: "Garde Impériale"
+      replaces: "Line Infantry"
+      description: "+10 Combat Strength when fighting on the home continent. Earns Great General points from kills."
+    unique_infrastructure:
+      name: "Château"
+      replaces: "None (unique improvement)"
+      description: "+1 Culture. +2 Culture if adjacent to a Wonder. +1 Appeal to adjacent tiles. Must be built adjacent to a River and cannot be adjacent to another Château."
+    play_style: "Wonder-focused culture victory, espionage specialist, defensive homeland bonuses."
+
+  - name: "Mvemba a Nzinga"
+    civilization: "Kongo"
+    leader_ability:
+      name: "Religious Convert"
+      description: "May not found a religion nor build Holy Sites. Receives all beliefs of the religion that has established itself in the majority of Kongolese cities. +2 Science, +1 Culture, and +1 Faith per turn for each Relic, Artifact, and Sculpture in Kongolese cities."
+    civ_ability:
+      name: "Nkisi"
+      description: "+2 Food, +2 Production, and +1 Faith from Rainforest tiles adjacent to a River. +1 Food, +1 Production from Rainforest tiles. Builders may clear Rainforest to build a Mbanza district."
+    unique_unit:
+      name: "Ngao Mbeba"
+      replaces: "Swordsman"
+      description: "+10 Combat Strength when defending against ranged attacks. Shields and armor provide +4 Combat Strength."
+    unique_infrastructure:
+      name: "Mbanza"
+      replaces: "Neighborhood"
+      description: "+5 Housing. +1 Food, +2 Gold for each adjacent Mbanza and City Center. Unlocked at Guilds instead of Urbanization."
+    play_style: "Cannot found religion, must convert to another's. Focus on rainforest preservation and great works collection."
+
+  - name: "Harald Hardrada"
+    civilization: "Norway"
+    leader_ability:
+      name: "Thunderbolt of the North"
+      description: "Allows coastal raiding for all naval melee units. Naval melee units pay no movement cost to embark or disembark. +50% Production towards naval melee units."
+    civ_ability:
+      name: "Knarr"
+      description: "Can traverse Ocean tiles once Shipbuilding is researched. Naval units heal in neutral territory. +1 Science from coastal resources."
+    unique_unit:
+      name: "Berserker"
+      replaces: "Man-at-Arms"
+      description: "+10 Combat Strength when attacking. +7 Combat Strength when adjacent to the coast. Amphibious (no Combat Strength penalty for attacking from sea)."
+    unique_infrastructure:
+      name: "Stave Church"
+      replaces: "Temple"
+      description: "In addition to Temple bonuses, provides +1 Production and +1 Faith from coastal resources in the city."
+    play_style: "Naval raiders, early ocean exploration, coastal-focused empire with amphibious assaults."
+
+  - name: "Alexander"
+    civilization: "Macedonia"
+    leader_ability:
+      name: "To the World's End"
+      description: "Macedonian units receive no war weariness. Upon capturing a city, it does not gain population until the next turn, and Macedonian units within the captured city's borders heal completely. Conquering a city with a Wonder grants +1 Eureka towards a random unresearched technology."
+    civ_ability:
+      name: "Hellenistic Fusion"
+      description: "Upon conquering a city, immediately gain a Eureka for the Classical or Medieval technology that allows its conquering unit, or a Classical or Medieval technology at random if the required tech is already researched."
+    unique_unit:
+      name: "Hypaspist"
+      replaces: "Swordsman"
+      description: "+5 Combat Strength when adjacent to a Great General. Gains +1 Combat Strength for every adjacent district."
+    unique_infrastructure:
+      name: "Basilikoi Paides"
+      replaces: "Barracks"
+      description: "In addition to Barracks bonuses, provides +1 Science and grants newly-trained non-siege units the Disciplined promotion (+5 Combat Strength when adjacent to a Great General)."
+    play_style: "Early conquest focus, eureka bonuses from capturing cities, military science development."
+
+  - name: "Cyrus"
+    civilization: "Persia"
+    leader_ability:
+      name: "Fall of Babylon"
+      description: "Occupied cities have no penalties to yields. +5 Loyalty per turn in occupied cities with a garrisoned unit. +1 Trade Route capacity upon declaring a Surprise War."
+    civ_ability:
+      name: "Satrapies"
+      description: "+1 Trade Route capacity with Political Philosophy. +2 Gold and +1 Culture from Trade Routes to your own cities per each different luxury resource at the destination."
+    unique_unit:
+      name: "Immortal"
+      replaces: "Swordsman"
+      description: "+2 Movement when beginning a turn without full Health. Ranged Defense Strength of 17."
+    unique_infrastructure:
+      name: "Pairidaeza"
+      replaces: "None (unique improvement)"
+      description: "+2 Gold, +1 Culture, and +1 Appeal. +1 Appeal to adjacent tiles. Receives additional yields from adjacent Holy Sites, Campus, and Theater Square districts based on the district's adjacency bonus."
+    play_style: "Surprise wars and occupation management, internal trade routes with luxury resources, cultural improvements."
+
+  - name: "John Curtin"
+    civilization: "Australia"
+    leader_ability:
+      name: "Citadel of Civilization"
+      description: "+100% Production in all cities when a Defensive War is declared on Australia or when Australia liberates a city. +1 Housing in all cities for every 2 governments Australia has unlocked."
+    civ_ability:
+      name: "Land Down Under"
+      description: "Cities founded on Coastal tiles gain +3 Housing. Pastures trigger a Culture Bomb and provide +1 Food. Units receive +5 Combat Strength in tiles adjacent to Coast or Reef."
+    unique_unit:
+      name: "Digger"
+      replaces: "Infantry"
+      description: "+10 Combat Strength when fighting outside your territory. +5 Combat Strength on Coast and Reef tiles."
+    unique_infrastructure:
+      name: "Outback Station"
+      replaces: "None (unique improvement)"
+      description: "+1 Food, +1 Production. +1 Food for each adjacent Pasture. +1 Production for each adjacent Outback Station. Can be built on Desert, Desert Hills, Plains, or Plains Hills."
+    play_style: "Coastal cities, defensive bonuses during wars, cultural expansion through pastures, strong late-game military."
+
+  - name: "Jayavarman VII"
+    civilization: "Khmer"
+    leader_ability:
+      name: "Monasteries of the King"
+      description: "Holy Sites provide +2 Food and +1 Housing if placed on a River. Holy Sites trigger a Culture Bomb when completed, claiming surrounding tiles."
+    civ_ability:
+      name: "Grand Barays"
+      description: "Farms provide +1 Food if adjacent to an Aqueduct, and +1 Faith if adjacent to a Holy Site. Aqueducts provide +1 Faith and +1 Amenity."
+    unique_unit:
+      name: "Domrey"
+      replaces: "Catapult"
+      description: "+1 Movement. Exerts Zone of Control. Can move after attacking."
+    unique_infrastructure:
+      name: "Prasat"
+      replaces: "Temple"
+      description: "In addition to Temple bonuses, provides +1 Faith and +1 Relic slot. Missionaries built in this city can spread religion one additional time."
+    play_style: "River-based holy sites, faith generation through farms and aqueducts, cultural expansion through religion."
+
+  - name: "Seondeok"
+    civilization: "Korea"
+    leader_ability:
+      name: "Hwarang"
+      description: "Upon completing a Campus or Seowon, or when promoting a unit, receive a random Eureka. Cities with an established Governor gain +3% Science and +3% Culture."
+    civ_ability:
+      name: "Three Kingdoms"
+      description: "Mines provide +1 Science. Seowon districts provide +4 Science and gain additional Science equal to their adjacency bonus."
+    unique_unit:
+      name: "Hwacha"
+      replaces: "Field Cannon"
+      description: "Higher Combat Strength (55 vs 50). More effective against land units."
+    unique_infrastructure:
+      name: "Seowon"
+      replaces: "Campus"
+      description: "+4 Science. Receives no adjacency bonuses from adjacent districts, but receives from Geothermal Fissures, Mountains, and Reefs."
+    play_style: "Science victory focus, governor bonuses, mining for science, strong unique campus replacement."
+
+  - name: "Wilhelmina"
+    civilization: "Netherlands"
+    leader_ability:
+      name: "Radio Oranje"
+      description: "Domestic Trade Routes provide +1 Loyalty per turn to the starting city. Trade Routes to foreign cities receive +1 Culture for each different type of terrain in the Dutch territory."
+    civ_ability:
+      name: "Grote Rivieren"
+      description: "Major Rivers provide +2 Gold adjacency for Commercial Hubs, Harbors, and Dams. Building a Campus, Theater Square, or Industrial Zone on Marsh, Floodplains, or Oasis costs 50% less Production."
+    unique_unit:
+      name: "De Zeven Provinciën"
+      replaces: "Frigate"
+      description: "+1 Combat Strength for each adjacent De Zeven Provinciën, Frigate, or Privateer. Can capture enemy ships."
+    unique_infrastructure:
+      name: "Polder"
+      replaces: "None (unique improvement)"
+      description: "+1 Food, +1 Production. +1 Gold if adjacent to at least 2 Polder improvements. +1 Food if adjacent to a City Center. Can only be built on Marsh or Floodplains."
+    play_style: "River commerce focus, marsh/floodplains development, naval warfare with fleet formations."
+
+  - name: "Shaka"
+    civilization: "Zulu"
+    leader_ability:
+      name: "Amabutho"
+      description: "Forming a corps or army is 50% cheaper and upgrades the unit by one era. Units flanked by a corps or army gain +5 Combat Strength. Unlocks the unique Corps and Army names."
+    civ_ability:
+      name: "Isibongo"
+      description: "Conquering a city with a garrisoned unit upgrades the most experienced unit in the garrison into a corps or army, if the proper civics are unlocked."
+    unique_unit:
+      name: "Impi"
+      replaces: "Pikeman"
+      description: "+1 Movement. Bonus XP from defeating units. Cheaper to upgrade into."
+    unique_infrastructure:
+      name: "Ikanda"
+      replaces: "Encampment"
+      description: "In addition to Encampment bonuses, provides +1 Housing and faster corps/army creation. Cities with an Ikanda can build corps and armies directly once the proper civics are unlocked."
+    play_style: "Corps and army military focus, early formation of powerful combined units, conquest-based expansion."
+
+  - name: "Genghis Khan"
+    civilization: "Mongolia"
+    leader_ability:
+      name: "Mongol Horde"
+      description: "All cavalry class and Keshig units receive +3 Combat Strength and +1 Movement. Cavalry class and Keshig units gain +1 Movement after defeating a unit."
+    civ_ability:
+      name: "Örtöö"
+      description: "Trade Routes can immediately plunder Trade Routes that they pass within 1 tile of, gaining Gold and ending the route. Trading Posts grant +2 Gold to Trade Routes passing through, and grant one level of Diplomatic Visibility with their owner."
+    unique_unit:
+      name: "Keshig"
+      replaces: "Knight"
+      description: "Ranged attack with 1 Range. +4 Combat Strength for each adjacent light cavalry unit. Can move and shoot on the same turn."
+    unique_infrastructure:
+      name: "Ordu"
+      replaces: "Stable"
+      description: "In addition to Stable bonuses, provides +1 Movement to all cavalry class units trained in this city."
+    play_style: "Mobile cavalry warfare, trade route raiding, rapid movement and harassment tactics."
+
+  - name: "Robert the Bruce"
+    civilization: "Scotland"
+    leader_ability:
+      name: "Bannockburn"
+      description: "Upon declaring a Liberation War or Defensive War, all Scottish units receive +1 Movement and +5 Combat Strength, and cities receive +100% Production towards units for 10 turns."
+    civ_ability:
+      name: "Scottish Enlightenment"
+      description: "Happy cities receive +5% Science and Production, and +1 Great Scientist point per Campus and +1 Great Engineer point per Industrial Zone. Ecstatic cities double these bonuses."
+    unique_unit:
+      name: "Highlander"
+      replaces: "Ranger"
+      description: "+5 Combat Strength on Hills and in Forest, and +1 Sight. Costs no movement to pillage."
+    unique_infrastructure:
+      name: "Golf Course"
+      replaces: "None (unique improvement)"
+      description: "+2 Gold, +1 Culture, and +1 Amenity. +1 Culture if adjacent to a City Center. +1 Gold for each adjacent Coastal or Lake tile."
+    play_style: "Happiness-focused science and production, defensive wars, terrain-based military advantages."
+
+  - name: "Chandragupta"
+    civilization: "India"
+    leader_ability:
+      name: "Arthashastra"
+      description: "May declare War of Territorial Expansion with Military Engineering instead of Mobilization. +2 Movement and +5 Combat Strength for all units for 10 turns after declaring a War of Territorial Expansion."
+    civ_ability:
+      name: "Dharma"
+      description: "Followers of Gandhi's founded Religion receive +1 Happiness. +2 Spread Religion charges for Missionaries. Gandhi receives the ability to build Vihara."
+    unique_unit:
+      name: "Varu"
+      replaces: "Elephant"
+      description: "+1 Movement. Reduces adjacent enemy unit Combat Strength by 5."
+    unique_infrastructure:
+      name: "Stepwell"
+      replaces: "None (unique improvement)"
+      description: "+1 Food, +1 Housing. +1 Faith if adjacent to a Holy Site district. +1 Food if adjacent to a Farm."
+    play_style: "Early territorial expansion wars, elephant-based military, stepwell infrastructure development."
+
+  - name: "Lautaro"
+    civilization: "Mapuche"
+    leader_ability:
+      name: "Swift Hawk"
+      description: "Units trained in cities with an established Governor gain +25% Combat Experience. +10 Combat Strength when fighting civilizations that are in a Golden or Heroic Age."
+    civ_ability:
+      name: "Toqui"
+      description: "All units gain +10 Combat Strength when fighting in Hills, Forest, or Rainforest tiles within Mapuche territory. Golden Age points from pillaging increased by 100%."
+    unique_unit:
+      name: "Malón Raider"
+      replaces: "Recon"
+      description: "Pillaging costs 1 Movement point. No sight or Movement penalty in Forest or Rainforest. +5 Combat Strength when adjacent to a promoted unit."
+    unique_infrastructure:
+      name: "Chemamull"
+      replaces: "None (unique improvement)"
+      description: "+1 Culture. +1 Culture for each adjacent Luxury resource. Provides +1 Tourism with Flight. Cannot be built adjacent to another Chemamull."
+    play_style: "Terrain-based defensive combat, governor development, pillaging and raiding tactics."
+
+  - name: "Poundmaker"
+    civilization: "Cree"
+    leader_ability:
+      name: "Favorable Terms"
+      description: "All Alliance types provide Shared Visibility. Trade Routes grant +1 Gold to both cities per Camp or Pasture at the destination city."
+    civ_ability:
+      name: "Nihithaw"
+      description: "All units can move in Forest and Rainforest as if they were Roads, and these tiles do not cost extra Movement points. Building the first Trading Post in a foreign city grants a free Trader in the origin city."
+    unique_unit:
+      name: "Okihtcitaw"
+      replaces: "Scout"
+      description: "+1 Sight and +1 Combat Strength. Can build a Trader with a promotion."
+    unique_infrastructure:
+      name: "Mekewap"
+      replaces: "None (unique improvement)"
+      description: "+1 Production, +1 Housing. +1 Food and +1 Gold if adjacent to a Luxury resource. +2 Production if adjacent to a Bonus or Strategic resource."
+    play_style: "Trade route and alliance focus, forest movement bonuses, luxury resource development."
+
+  - name: "Kristina"
+    civilization: "Sweden"
+    leader_ability:
+      name: "Minerva of the North"
+      description: "Buildings in Government Plaza and all types of Specialty Districts provide +2 Great Scientist, Great Engineer, Great Merchant, Great Artist, Great Musician, and Great Writer points. Sweden can construct the Queen's Bibliotheque, a unique Government Plaza building."
+    civ_ability:
+      name: "Nobel Prize"
+      description: "Gains 50 Diplomatic Favor upon recruiting a Great Person with a Industrial Era or later prerequisite. +1 Great Engineer point from Factories, +1 Great Scientist point from Universities."
+    unique_unit:
+      name: "Carolean"
+      replaces: "Pike and Shot"
+      description: "+3 Combat Strength for each unused Movement point (so up to +6 if it hasn't moved). Can move after attacking."
+    unique_infrastructure:
+      name: "Open-Air Museum"
+      replaces: "Archaeological Museum"
+      description: "In addition to Archaeological Museum bonuses, provides +2 Loyalty and +2 Tourism from each type of terrain (Coastal, Desert, Tundra, etc.) in which Sweden has at least one city."
+    play_style: "Great Person generation focus, diplomacy through great people, terrain diversity for tourism."
+
+  - name: "Mansa Musa"
+    civilization: "Mali"
+    leader_ability:
+      name: "Sahel Merchants"
+      description: "Entering a new era grants a random promotion to all Trader units. International Trade Routes gain +1 Gold for each Desert tile in the sending city, including Floodplains."
+    civ_ability:
+      name: "Songs of the Jeli"
+      description: "City Centers receive +1 Faith and +1 Food from adjacent Desert and Desert Hills. Mines over Luxury and Bonus resources provide +4 Gold but -1 Production. Commercial Hubs provide +2 Faith and grant Traders the ability to purchase with Faith."
+    unique_unit:
+      name: "Mandekalu Cavalry"
+      replaces: "Knight"
+      description: "Protects Traders within 1 tile from being plundered. +1 Gold from kills."
+    unique_infrastructure:
+      name: "Suguba"
+      replaces: "Commercial Hub"
+      description: "In addition to Commercial Hub bonuses, provides +1 Gold for each adjacent River, Holy Site, Harbor, and up to 2 adjacent Districts, and +2 Faith."
+    play_style: "Faith-based economy, desert expansion, trade route protection, gold generation from desert tiles."
+
+  - name: "Matthias Corvinus"
+    civilization: "Hungary"
+    leader_ability:
+      name: "Raven King"
+      description: "Levied city-state units gain +2 Movement and +5 Combat Strength. May upgrade levied city-state units with Gold and resources."
+    civ_ability:
+      name: "Pearl of the Danube"
+      description: "Districts and Buildings constructed across a River from a City Center cost 50% less Production. +50% Production towards Districts and Buildings constructed across a River from any District with a building."
+    unique_unit:
+      name: "Black Army"
+      replaces: "Courser"
+      description: "+3 Gold per turn. Levying the unit's city-state costs 75% less Gold, and returns 2 Envoys."
+    unique_infrastructure:
+      name: "Thermal Bath"
+      replaces: "Zoo"
+      description: "In addition to Zoo bonuses, provides +2 Amenities and +3 Production, and extends the effects of its Entertainment Complex's buildings to all cities within 9 tiles instead of 6."
+    play_style: "City-state alliance focus, river-based development, levying city-state military units."
+
+  - name: "Pachacuti"
+    civilization: "Inca"
+    leader_ability:
+      name: "Qhapaq Ñan"
+      description: "Domestic Trade Routes gain +1 Food per Mountain in the origin city, and +1 Production per Mountain in the destination city."
+    civ_ability:
+      name: "Mit'a"
+      description: "Citizens may work Mountain tiles. Mountain tiles provide +2 Production, and +1 Food for each adjacent Terrace Farm."
+    unique_unit:
+      name: "Warak'aq"
+      replaces: "Skirmisher"
+      description: "Has no sight or movement penalties in Hills terrain. +10 Combat Strength when fighting on Hills."
+    unique_infrastructure:
+      name: "Terrace Farm"
+      replaces: "None (unique improvement)"
+      description: "+1 Food. +1 Food for each adjacent Mountain. +1 Production with Civil Engineering. Can only be built on Hills. Prevents Erosion effects on this tile."
+    play_style: "Mountain-based empire, terrace farm development, high-altitude military advantages."
+
+  - name: "Wilfrid Laurier"
+    civilization: "Canada"
+    leader_ability:
+      name: "The Last Best West"
+      description: "May purchase Snow, Tundra, and Snow Hills tiles with Gold after researching Civil Engineering. Snow, Tundra, and Snow Hills provide +1 Food and +1 Production when adjacent to a Camp. Farms built on Snow, Tundra, and Snow Hills provide +1 Gold."
+    civ_ability:
+      name: "Four Faces of Peace"
+      description: "Cannot declare or be the target of Surprise Wars. Cannot declare war on City-States. +1 Diplomatic Favor per turn for each unused unit promotion point. +100% Diplomatic Favor from Emergencies and Scored Competitions."
+    unique_unit:
+      name: "Mountie"
+      replaces: "Light Cavalry"
+      description: "+5 Combat Strength when fighting near National Parks. Creating a National Park grants +1 Culture to the city that built the Mountie."
+    unique_infrastructure:
+      name: "Ice Hockey Rink"
+      replaces: "None (unique improvement)"
+      description: "+1 Amenity. +2 Culture if adjacent to a Stadium, and +1 Culture if adjacent to a Tundra or Snow tile. +2 Food and +2 Production if adjacent to a Stadium after Professional Sports."
+    play_style: "Peaceful diplomacy, tundra expansion, national park creation, diplomatic favor accumulation."
+
+  - name: "Dido"
+    civilization: "Phoenicia"
+    leader_ability:
+      name: "Founder of Carthage"
+      description: "May move the Capital to a city with a Cothon by purchasing it with Gold or Faith. Units may cross mountains after the Classical Era, taking 50 HP damage if they end a turn on a Mountain."
+    civ_ability:
+      name: "Mediterranean Colonies"
+      description: "Coastal cities founded by Phoenicia and in the same continent as the Phoenician capital always have full Loyalty. +50% Production towards Districts in cities not on the same continent as the Capital."
+    unique_unit:
+      name: "Bireme"
+      replaces: "Galley"
+      description: "+1 Movement and +1 sight. Traders embarked on this unit are protected from Barbarians."
+    unique_infrastructure:
+      name: "Cothon"
+      replaces: "Harbor"
+      description: "In addition to Harbor bonuses, provides +50% Production towards Settlers and +1 Production. Units built in this city start with the Coastal Raider promotion."
+    play_style: "Multi-continental colonization, coastal focus, settler production, cross-continental expansion."
+
+  - name: "Eleanor of Aquitaine"
+    civilization: "England or France"
+    leader_ability:
+      name: "Court of Love"
+      description: "Great Works provide +2 Loyalty per turn to this city and -1 Loyalty per turn to foreign cities within 9 tiles. A city that leaves another civ due to loss of Loyalty and is receiving the most Loyalty pressure from Eleanor instantly joins her empire."
+    civ_ability:
+      name: "Workshop of the World (England) or Grand Tour (France)"
+      description: "Depends on which civilization is chosen."
+    unique_unit:
+      name: "Redcoat (England) or Garde Impériale (France)"
+      replaces: "Line Infantry"
+      description: "Depends on which civilization is chosen."
+    unique_infrastructure:
+      name: "Royal Navy Dockyard (England) or Château (France)"
+      replaces: "Harbor (England) or None (France)"
+      description: "Depends on which civilization is chosen."
+    play_style: "Great Works loyalty warfare, cultural conversion of enemy cities, high great work production."
+
+  - name: "Kupe"
+    civilization: "Maori"
+    leader_ability:
+      name: "Kupe's Voyage"
+      description: "Starts the game in the Ocean. +2 Science and +2 Culture per turn before settling the first city. Palace provides +3 Housing and +1 Amenity. +1 Population when first settling on a foreign continent."
+    civ_ability:
+      name: "Mana"
+      description: "Embarked units receive +5 Combat Strength and +2 Movement. +1 Faith and +2 Culture from Unimproved Forest and Rainforest tiles. Units receive +1 Combat Strength for each adjacent unimproved Forest or Rainforest tile."
+    unique_unit:
+      name: "Toa"
+      replaces: "Swordsman"
+      description: "+5 Combat Strength if there's an adjacent enemy unit. Building a Pā grants +1 Culture to this unit."
+    unique_infrastructure:
+      name: "Marae"
+      replaces: "Amphitheater"
+      description: "In addition to Amphitheater bonuses, provides +1 Faith and +1 Culture to all tiles with a passable feature in this city's borders."
+    play_style: "Ocean start, preserve forests, naval combat bonuses, culture from unimproved features."
+
+  - name: "Suleiman"
+    civilization: "Ottoman Empire"
+    leader_ability:
+      name: "Grand Vizier"
+      description: "Unique Governor Ibrahim. +1 Governor Title when any other civ chooses their first promotion for a Governor type that Suleiman has not yet promoted."
+    civ_ability:
+      name: "Great Turkish Bombard"
+      description: "Siege units +5 Combat Strength vs district defenses and deal full damage to district walls. Conquering a city with a siege unit grants a Governor Title."
+    unique_unit:
+      name: "Janissary"
+      replaces: "Musketman"
+      description: "+1 Combat Strength for every adjacent military unit (land or naval). Cheaper to train if there is a garrisoned unit in the city."
+    unique_infrastructure:
+      name: "Grand Bazaar"
+      replaces: "Bank"
+      description: "In addition to Bank bonuses, provides +1 Amenity for every 4 Luxury resources in this city and +1 Strategic resource per turn."
+    play_style: "Siege warfare specialist, governor development, luxury resource trading, city conquest focus."
+
+  - name: "Hammurabi"
+    civilization: "Babylon"
+    leader_ability:
+      name: "Ninu Ilu Sirum"
+      description: "Eurekas provide full technology boosts (100% instead of 50%). Babylon receives Eurekas for all technologies when the required unit or improvement is completed."
+    civ_ability:
+      name: "Enuma Anu Enlil"
+      description: "When Babylon earns a Great Scientist, they also receive a Eureka for a random technology from the Great Scientist's era. Palgum (unique improvement) unlocked with Astrology instead of Bronze Working."
+    unique_unit:
+      name: "Sabum Kibittum"
+      replaces: "Man-at-Arms"
+      description: "No resource requirement. +17 Combat Strength against Heavy and Light Cavalry."
+    unique_infrastructure:
+      name: "Palgum"
+      replaces: "None (unique improvement)"
+      description: "+2 Science. +1 Science for each adjacent Marsh, Oasis, Desert, or Desert Hills. Unlocked with Astrology instead of Bronze Working."
+    play_style: "Technology acceleration through eurekas, scientific infrastructure in desert/marsh areas, unique early tech progression."
