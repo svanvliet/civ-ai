@@ -42,8 +42,8 @@ body, .gradio-container, .dark {
     --background-fill-tertiary: #3a3225 !important;
     --color-accent-soft: #0f2d4a !important;
     --color-accent: #a98c36 !important;
-    --border-color-primary: rgba(169, 140, 54, 0.3) !important;
-    --border-color-accent: rgba(169, 140, 54, 0.4) !important;
+    --border-color-primary: transparent !important;
+    --border-color-accent: transparent !important;
     --color-text-body: #e8dcc8 !important;
     --color-text-label: #dfc373 !important;
     --color-text-subdued: #9e927e !important;
@@ -132,7 +132,10 @@ body, .gradio-container {
 
 .message-bubble-border {
     border: none !important;
+    border-color: transparent !important;
     background: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
 }
 
 /* Reduce padding inside messages */

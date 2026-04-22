@@ -165,24 +165,24 @@ def _cgimage_to_pil(cg_image) -> Image.Image:
     Returns:
         PIL Image
     """
-    # Get image dimensions
+    # Get image dimensions and stride
     width = Quartz.CGImageGetWidth(cg_image)
     height = Quartz.CGImageGetHeight(cg_image)
+    bytes_per_row = Quartz.CGImageGetBytesPerRow(cg_image)
     
     # Get data provider and extract pixel data
     data_provider = Quartz.CGImageGetDataProvider(cg_image)
     pixel_data = Quartz.CGDataProviderCopyData(data_provider)
     
-    # Convert to PIL Image
-    # CGImage uses BGRA format by default on macOS
-    pil_image = Image.frombytes("RGBA", (width, height), pixel_data, "raw", "BGRA", 0, 1)
+    # CGImage uses BGRA format on macOS.
+    # bytes_per_row may differ from width*4 on Retina displays (row padding).
+    # We pass bytes_per_row as the stride parameter to handle this correctly.
+    pil_image = Image.frombytes(
+        "RGBA", (width, height), pixel_data, "raw", "BGRA", bytes_per_row, 1
+    )
     
-    # Convert to RGB (remove alpha channel)
-    if pil_image.mode == "RGBA":
-        # Create white background
-        background = Image.new("RGB", pil_image.size, (255, 255, 255))
-        background.paste(pil_image, mask=pil_image.split()[3])  # Use alpha channel as mask
-        pil_image = background
+    # Convert to RGB (drop alpha)
+    pil_image = pil_image.convert("RGB")
     
     return pil_image
 
