@@ -6,17 +6,7 @@ import threading
 import time
 from pathlib import Path
 
-from src.config import Config, DEFAULT_CONFIG
-from src.knowledge.rag import CivKnowledgeRAG
-from src.llm import ChatEngine, check_ollama_health, ensure_model, OllamaError
-from src.ui import create_ui, CIV6_CSS
-from src.window_manager import (
-    arrange_windows,
-    launch_civ6_via_steam,
-    open_url_in_browser,
-    wait_for_window,
-)
-
+# Configure logging FIRST — before any imports that might log
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
@@ -34,17 +24,33 @@ BANNER = r"""
 
 def _step(msg: str) -> None:
     logger.info(f"▸ {msg}")
+    sys.stdout.flush()
 
 
-def main(config: Config | None = None, skip_game: bool = False) -> None:
+def main(config: "Config | None" = None, skip_game: bool = False) -> None:
     """Launch the full Civ AI experience.
 
     Args:
         config: Override the default configuration.
         skip_game: If True, skip launching Civ VI (useful for development).
     """
-    config = config or DEFAULT_CONFIG
     print(BANNER)
+
+    # --- Lazy imports so banner prints immediately ---
+    _step("Loading modules …")
+    from src.config import Config, DEFAULT_CONFIG
+    from src.knowledge.rag import CivKnowledgeRAG
+    from src.llm import ChatEngine, check_ollama_health, ensure_model, OllamaError
+    from src.ui import create_ui, CIV6_CSS
+    from src.window_manager import (
+        arrange_windows,
+        launch_civ6_via_steam,
+        open_url_in_browser,
+        wait_for_window,
+    )
+
+    config = config or DEFAULT_CONFIG
+    logger.info("✓ Modules loaded")
 
     # ------------------------------------------------------------------
     # Step 1: Check Ollama

@@ -18,4 +18,4 @@ else
 fi
 
 # Pass all arguments through (e.g. --skip-game)
-exec python -m src.main "$@"
+exec python -u -m src.main "$@"

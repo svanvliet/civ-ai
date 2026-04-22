@@ -4,8 +4,6 @@ from pathlib import Path
 import yaml
 import logging
 from typing import List, Dict, Optional, Any
-import chromadb
-from sentence_transformers import SentenceTransformer
 
 
 class CivKnowledgeRAG:
@@ -34,8 +32,10 @@ class CivKnowledgeRAG:
         # Initialize logging
         self.logger = logging.getLogger(__name__)
         
-        # Initialize embedding model
+        # Initialize embedding model (lazy imports for fast startup)
         try:
+            from sentence_transformers import SentenceTransformer
+            self.logger.info(f"Loading embedding model {embedding_model} …")
             self.embedding_model = SentenceTransformer(embedding_model)
         except Exception as e:
             self.logger.error(f"Failed to load embedding model {embedding_model}: {e}")
@@ -43,6 +43,7 @@ class CivKnowledgeRAG:
         
         # Initialize ChromaDB
         try:
+            import chromadb
             self.chroma_client = chromadb.PersistentClient(path=persist_dir)
             self.collection = self.chroma_client.get_or_create_collection(
                 name=collection_name,
