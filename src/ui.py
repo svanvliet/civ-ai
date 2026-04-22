@@ -26,13 +26,40 @@ CIV6_CSS = """
 :root {
     --civ6-gold: #dfc373;
     --civ6-dark-gold: #a98c36;
-    --civ6-parchment: #f3ecd7;
+    --civ6-parchment: #e8dcc8;
     --civ6-brown: #3a3225;
     --civ6-dark-brown: #1e1a14;
     --civ6-panel: #2e2820;
     --civ6-navy: #0f2d4a;
     --civ6-text: #e8dcc8;
     --civ6-text-muted: #9e927e;
+}
+
+/* ---- Override Gradio's CSS variables to match our theme ---- */
+body, .gradio-container, .dark {
+    --background-fill-primary: #1e1a14 !important;
+    --background-fill-secondary: #2e2820 !important;
+    --background-fill-tertiary: #3a3225 !important;
+    --color-accent-soft: #0f2d4a !important;
+    --color-accent: #a98c36 !important;
+    --border-color-primary: rgba(169, 140, 54, 0.3) !important;
+    --border-color-accent: rgba(169, 140, 54, 0.4) !important;
+    --color-text-body: #e8dcc8 !important;
+    --color-text-label: #dfc373 !important;
+    --color-text-subdued: #9e927e !important;
+    --body-background-fill: #1e1a14 !important;
+    --block-background-fill: #2e2820 !important;
+    --panel-background-fill: #2e2820 !important;
+    --input-background-fill: #3a3225 !important;
+    --button-secondary-background-fill: #3a3225 !important;
+    --button-secondary-text-color: #dfc373 !important;
+    --button-secondary-border-color: #a98c36 !important;
+    --neutral-50: #2e2820 !important;
+    --neutral-100: #3a3225 !important;
+    --neutral-200: #4a4235 !important;
+    --neutral-800: #e8dcc8 !important;
+    --neutral-900: #f3ecd7 !important;
+    --spacing-xxl: 8px !important;
 }
 
 /* ---- Global ---- */
@@ -73,62 +100,83 @@ body, .gradio-container {
 }
 
 /* ---- Chatbot container ---- */
-.chatbot, .chatbot > div {
+.chatbot, .chatbot > div, .chatbot .wrapper {
     background: var(--civ6-brown) !important;
     border: 1px solid var(--civ6-dark-gold) !important;
     border-radius: 8px !important;
 }
 
-/* ---- Message bubbles — target Gradio 6 actual structure ---- */
+/* ---- Kill white backgrounds on Gradio internals ---- */
+.bubble-wrap, .message-wrap, .panel-wrap {
+    background: transparent !important;
+    padding-top: 4px !important;
+}
+
+.panel {
+    background: transparent !important;
+}
+
+.panel.bot-row {
+    background: var(--civ6-panel) !important;
+}
+
+.panel.user-row {
+    background: var(--civ6-navy) !important;
+}
+
+/* Message bubbles */
+.bubble {
+    background: transparent !important;
+    border: none !important;
+}
+
+.message-bubble-border {
+    border: none !important;
+    background: transparent !important;
+}
+
+/* Reduce padding inside messages */
+.message-content {
+    padding: 4px 8px !important;
+}
+
+.message-row {
+    padding: 2px 0 !important;
+}
+
+.message-row:first-child {
+    padding-top: 4px !important;
+}
+
 /* Bot messages */
-.chatbot .bot {
+.bot, .bot-row {
     background: var(--civ6-panel) !important;
     color: var(--civ6-text) !important;
-    border: 1px solid rgba(169, 140, 54, 0.25) !important;
     border-radius: 8px !important;
 }
 
-.chatbot .bot p, .chatbot .bot li, .chatbot .bot span,
-.chatbot .bot div {
+.bot p, .bot li, .bot span, .bot div, .bot td, .bot th {
     color: var(--civ6-text) !important;
     font-family: 'EB Garamond', 'Georgia', serif !important;
     font-size: 1.05em !important;
-    line-height: 1.65 !important;
+    line-height: 1.6 !important;
     text-transform: none !important;
 }
 
 /* User messages */
-.chatbot .user {
+.user, .user-row {
     background: var(--civ6-navy) !important;
     color: var(--civ6-parchment) !important;
-    border: 1px solid rgba(169, 140, 54, 0.3) !important;
     border-radius: 8px !important;
 }
 
-.chatbot .user p, .chatbot .user li, .chatbot .user span,
-.chatbot .user div {
+.user p, .user li, .user span, .user div {
     color: var(--civ6-parchment) !important;
     font-family: 'EB Garamond', 'Georgia', serif !important;
     text-transform: none !important;
 }
 
-/* Catch-all for any message wrapper Gradio uses */
-.chatbot [data-testid="bot"], .chatbot [data-testid="user"],
-.chatbot .message, .chatbot .bubble-wrap,
-.chatbot .role-bot, .chatbot .role-user {
-    font-family: 'EB Garamond', 'Georgia', serif !important;
-    text-transform: none !important;
-}
-
-/* Force dark background on any white panels inside chatbot */
-.chatbot div[class*="message"], .chatbot div[class*="bubble"],
-.chatbot .prose, .chatbot .markdown {
-    background: transparent !important;
-    color: var(--civ6-text) !important;
-    text-transform: none !important;
-}
-
-/* Headings and bold inside messages — gold accent */
+/* Gold accents for bold/headings in messages */
 .chatbot strong, .chatbot b {
     color: var(--civ6-gold) !important;
 }
@@ -141,6 +189,17 @@ body, .gradio-container {
 
 .chatbot ol, .chatbot ul {
     margin-left: 1.2em;
+}
+
+.chatbot a {
+    color: var(--civ6-gold) !important;
+}
+
+/* ---- Message action buttons (share, copy, delete) ---- */
+.message-buttons, .message-buttons button, .icon-button-wrapper {
+    background: transparent !important;
+    color: var(--civ6-text-muted) !important;
+    border: none !important;
 }
 
 /* ---- Input textbox ---- */
@@ -174,7 +233,6 @@ button.primary {
     font-family: 'Cinzel', serif !important;
     font-weight: 600 !important;
     letter-spacing: 0.05em !important;
-    box-shadow: 0 2px 6px rgba(0,0,0,0.3) !important;
 }
 
 button.primary:hover {
@@ -205,7 +263,7 @@ button.secondary:hover {
     margin-bottom: 10px;
 }
 
-/* Radio / labels — NOT uppercase */
+/* Labels — Cinzel but not uppercase */
 label, .label-text, span.text-lg {
     color: var(--civ6-gold) !important;
     font-family: 'Cinzel', serif !important;
@@ -214,7 +272,7 @@ label, .label-text, span.text-lg {
 }
 
 /* Radio option labels */
-.gradio-radio label span, .gradio-radio .label-text {
+.gradio-radio label span {
     text-transform: none !important;
     font-family: 'EB Garamond', serif !important;
     color: var(--civ6-text) !important;
@@ -227,10 +285,10 @@ label, .label-text, span.text-lg {
 ::-webkit-scrollbar-thumb { background: var(--civ6-dark-gold); border-radius: 4px; }
 ::-webkit-scrollbar-thumb:hover { background: var(--civ6-gold); }
 
-/* ---- Footer — tone it down ---- */
-footer { opacity: 0.4; }
+/* ---- Footer ---- */
+footer { opacity: 0.3; }
 
-/* ---- Prevent Cinzel small-caps from leaking into body text ---- */
+/* ---- Reset leaky styles ---- */
 * { font-variant: normal !important; }
 
 /* ---- LAYOUT: full-viewport flex with pinned input ---- */
@@ -242,14 +300,12 @@ footer { opacity: 0.4; }
     overflow: hidden !important;
 }
 
-/* The Row containing chat + sidebar should take all available space */
 .main-row {
     flex: 1 1 0 !important;
     min-height: 0 !important;
     overflow: hidden !important;
 }
 
-/* Chat column — flex column so chatbot grows and input stays at bottom */
 .chat-column {
     display: flex !important;
     flex-direction: column !important;
@@ -263,20 +319,17 @@ footer { opacity: 0.4; }
     overflow: hidden !important;
 }
 
-/* Make sure the chatbot itself scrolls internally */
 .chat-column .chatbot {
     height: 100% !important;
     max-height: 100% !important;
     overflow-y: auto !important;
 }
 
-/* Input box stays pinned at the bottom — never scrolls away */
 .chat-input {
     flex-shrink: 0 !important;
     padding: 8px 0 4px 0 !important;
 }
 
-/* Sidebar scrolls if needed */
 .sidebar-column {
     overflow-y: auto !important;
     height: 100% !important;
