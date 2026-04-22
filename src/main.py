@@ -107,13 +107,18 @@ def main(config: "Config | None" = None, skip_game: bool = False) -> None:
     # ------------------------------------------------------------------
     if not skip_game:
         _step("Launching Civilization VI via Steam …")
-        launch_civ6_via_steam(
-            app_id=config.steam.app_id,
-            launch_args=config.steam.launch_args,
+        logger.info(
+            "💡 TIP: Set Civ VI to windowed mode in Steam → Right-click "
+            "Civilization VI → Properties → Launch Options → add: -windowed"
         )
+        launch_civ6_via_steam(app_id=config.steam.app_id)
         _step(
             f"Waiting for Civ VI window (timeout: "
             f"{config.steam.startup_timeout_seconds}s) …"
+        )
+        logger.info(
+            "⚠ If window detection fails, grant Screen Recording permission: "
+            "System Settings → Privacy & Security → Screen Recording → enable Terminal"
         )
         found = wait_for_window(
             title_search=config.capture.window_title_search,

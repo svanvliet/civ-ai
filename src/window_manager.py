@@ -117,12 +117,10 @@ def launch_civ6_via_steam(
     app_id: str = "289070",
     launch_args: list[str] | None = None,
 ) -> None:
-    """Launch Civilization VI through Steam."""
-    cmd = ["open", "-a", "Steam", "--args", "-applaunch", app_id]
-    if launch_args:
-        cmd.extend(launch_args)
-    logger.info(f"Launching Civ VI: {' '.join(cmd)}")
-    subprocess.Popen(cmd)
+    """Launch Civilization VI through Steam using the steam:// URL protocol."""
+    url = f"steam://run/{app_id}"
+    logger.info(f"Launching Civ VI: open {url}")
+    subprocess.Popen(["open", url])
 
 
 def wait_for_window(
