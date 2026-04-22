@@ -23,9 +23,16 @@ class ModelConfig:
 
 @dataclass
 class CaptureConfig:
-    window_title_search: str = "Civilization VI"
+    window_title_search: str = "Civilization"
     fallback_titles: list[str] = field(
-        default_factory=lambda: ["Civilization VI", "Civ6", "CIVILIZATION VI"]
+        default_factory=lambda: [
+            "Civilization VI",
+            "Civilization® VI",
+            "Sid Meier",
+            "Civ6",
+            "CIVILIZATION",
+            "2K Launcher",
+        ]
     )
     max_image_width: int = 1920
     max_image_height: int = 1080

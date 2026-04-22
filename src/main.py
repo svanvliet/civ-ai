@@ -53,6 +53,28 @@ def main(config: "Config | None" = None, skip_game: bool = False) -> None:
     logger.info("✓ Modules loaded")
 
     # ------------------------------------------------------------------
+    # Step 0: Check Screen Recording permission
+    # ------------------------------------------------------------------
+    from src.capture import list_windows
+    test_windows = list_windows()
+    if not test_windows:
+        logger.warning(
+            "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n"
+            "  ⚠️  SCREEN RECORDING PERMISSION REQUIRED\n"
+            "  \n"
+            "  No windows are visible — macOS is blocking window access.\n"
+            "  \n"
+            "  To fix: System Settings → Privacy & Security →\n"
+            "  Screen Recording → enable your terminal app\n"
+            "  (Terminal, iTerm2, VS Code, etc.)\n"
+            "  \n"
+            "  Then restart this app.\n"
+            "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
+        )
+    else:
+        logger.info(f"✓ Screen Recording OK ({len(test_windows)} windows visible)")
+
+    # ------------------------------------------------------------------
     # Step 1: Check Ollama
     # ------------------------------------------------------------------
     _step("Checking Ollama …")

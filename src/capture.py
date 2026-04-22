@@ -72,19 +72,29 @@ def find_window(title_search: str, fallback_titles: Optional[List[str]] = None) 
     if fallback_titles:
         search_titles.extend(fallback_titles)
     
-    # Try each search title
+    # Try each search title — match against window title OR owner name
     for search_title in search_titles:
         search_lower = search_title.lower()
         logger.debug(f"Searching for window with title containing: '{search_title}'")
         
         for window in windows:
-            if search_lower in window["title"].lower():
-                logger.info(f"Found window: '{window['title']}' (ID: {window['window_id']})")
+            if (search_lower in window["title"].lower() or
+                    search_lower in window["owner_name"].lower()):
+                logger.info(
+                    f"Found window: '{window['title']}' "
+                    f"(owner: {window['owner_name']}, ID: {window['window_id']})"
+                )
                 return window
     
-    # Log available windows for debugging
-    available_titles = [w["title"] for w in windows[:10]]  # Limit to first 10 for readability
-    logger.warning(f"Window not found. Available windows: {available_titles}")
+    # Log available windows for debugging — include owner name
+    available = [f"'{w['title']}' ({w['owner_name']})" for w in windows[:20]]
+    if not windows:
+        logger.warning(
+            "Window not found. No windows visible — Screen Recording "
+            "permission may not be granted."
+        )
+    else:
+        logger.warning(f"Window not found. Available windows: {available}")
     
     return None
 
